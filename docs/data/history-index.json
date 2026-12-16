@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-16",
+    "totalCount": 85,
+    "markets": [
+      "创业板",
+      "深圳主板"
+    ]
+  },
+  {
     "date": "2026-12-15",
     "totalCount": 145,
     "markets": [

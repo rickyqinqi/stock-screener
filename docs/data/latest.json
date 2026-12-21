@@ -1,34 +1,262 @@
 {
-  "date": "2026-12-18",
-  "generatedAt": "2026-12-18T16:07:47.867Z",
-  "totalCount": 70,
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T19:44:12.693Z",
+  "totalCount": 89,
   "markets": {
     "创业板": {
       "type": "sz_cyb",
       "stocks": [
         {
-          "code": "sz301061",
-          "name": "匠心家居",
+          "code": "sz300473",
+          "name": "德尔股份",
           "market": "创业板",
           "marketSubType": "sz_cyb",
-          "price": 54.2,
-          "changePct": 2.01,
-          "chg60d": 34.79,
-          "pe": 24.03,
-          "pb": 3.56,
-          "totalMv": 15490000000,
-          "turnoverRate": 1.72,
-          "volumeRatio": 0.93,
-          "high52w": 84.88,
-          "low52w": 31.6,
+          "price": 59.89,
+          "changePct": 20,
+          "chg60d": 96.68,
+          "pe": 57.35,
+          "pb": 5.25,
+          "totalMv": 10341000000,
+          "turnoverRate": 14,
+          "volumeRatio": 1.16,
+          "high52w": 61.25,
+          "low52w": 19.96,
           "dimensions": {
             "industry": {
               "label": "其他/待分类",
               "tier": 5
             },
             "valuation": {
-              "label": "✅ PE 20-35 合理",
-              "tier": 2
+              "label": "⚠️ PE 35-60 偏高",
+              "tier": 3
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
+          "code": "sz301252",
+          "name": "同星科技",
+          "market": "创业板",
+          "marketSubType": "sz_cyb",
+          "price": 63.72,
+          "changePct": 0.27,
+          "chg60d": 72.78,
+          "pe": 99.73,
+          "pb": 8.33,
+          "totalMv": 10838000000,
+          "turnoverRate": 10.28,
+          "volumeRatio": 0.92,
+          "high52w": 71,
+          "low52w": 23.61,
+          "dimensions": {
+            "industry": {
+              "label": "汽车换热器",
+              "tier": 4
+            },
+            "valuation": {
+              "label": "🔴 PE 60-150 贵",
+              "tier": 4
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
+          "code": "sz300461",
+          "name": "田中精机",
+          "market": "创业板",
+          "marketSubType": "sz_cyb",
+          "price": 55.2,
+          "changePct": 10.91,
+          "chg60d": 66.02,
+          "pe": 618.57,
+          "pb": 14.82,
+          "totalMv": 8696000000,
+          "turnoverRate": 11.92,
+          "volumeRatio": 1.17,
+          "high52w": 77.55,
+          "low52w": 18.77,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "🔴 PE>150 极贵",
+              "tier": 5
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
+          "code": "sz300508",
+          "name": "维宏股份",
+          "market": "创业板",
+          "marketSubType": "sz_cyb",
+          "price": 54.85,
+          "changePct": 0.64,
+          "chg60d": 38.86,
+          "pe": 245.66,
+          "pb": 6.79,
+          "totalMv": 6018000000,
+          "turnoverRate": 14.51,
+          "volumeRatio": 0.74,
+          "high52w": 65.65,
+          "low52w": 29.05,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "🔴 PE>150 极贵",
+              "tier": 5
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
+          "code": "sz300007",
+          "name": "汉威科技",
+          "market": "创业板",
+          "marketSubType": "sz_cyb",
+          "price": 42.06,
+          "changePct": 8.63,
+          "chg60d": 38.67,
+          "pe": 85.85,
+          "pb": 4.57,
+          "totalMv": 13772000000,
+          "turnoverRate": 12.89,
+          "volumeRatio": 1.08,
+          "high52w": 67.83,
+          "low52w": 25.33,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "🔴 PE 60-150 贵",
+              "tier": 4
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
+          "code": "sz301575",
+          "name": "艾芬达",
+          "market": "创业板",
+          "marketSubType": "sz_cyb",
+          "price": 34.9,
+          "changePct": 4.46,
+          "chg60d": 38.22,
+          "pe": 38.8,
+          "pb": 2.94,
+          "totalMv": 4235000000,
+          "turnoverRate": 19.94,
+          "volumeRatio": 0.78,
+          "high52w": 40.14,
+          "low52w": 19.9,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "⚠️ PE 35-60 偏高",
+              "tier": 3
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
+          "code": "sz301225",
+          "name": "恒勃股份",
+          "market": "创业板",
+          "marketSubType": "sz_cyb",
+          "price": 80.7,
+          "changePct": 2.46,
+          "chg60d": 35.02,
+          "pe": 105.07,
+          "pb": 7.13,
+          "totalMv": 11626000000,
+          "turnoverRate": 3.27,
+          "volumeRatio": 0.75,
+          "high52w": 128.92,
+          "low52w": 43.79,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "🔴 PE 60-150 贵",
+              "tier": 4
             },
             "capital": {
               "label": "未单独分析",
@@ -49,14 +277,14 @@
           "name": "尚水智能",
           "market": "创业板",
           "marketSubType": "sz_cyb",
-          "price": 58.4,
-          "changePct": 1.2,
-          "chg60d": 33.21,
-          "pe": 161.98,
-          "pb": 4.55,
-          "totalMv": 5840000000,
-          "turnoverRate": 30.7,
-          "volumeRatio": 1.04,
+          "price": 60,
+          "changePct": 2.74,
+          "chg60d": 29.56,
+          "pe": 166.42,
+          "pb": 4.68,
+          "totalMv": 6000000000,
+          "turnoverRate": 26.12,
+          "volumeRatio": 0.82,
           "high52w": 116.31,
           "low52w": 40.5,
           "dimensions": {
@@ -83,28 +311,28 @@
           }
         },
         {
-          "code": "sz300824",
-          "name": "北鼎股份",
+          "code": "sz300224",
+          "name": "正海磁材",
           "market": "创业板",
           "marketSubType": "sz_cyb",
-          "price": 9.67,
-          "changePct": 3.76,
-          "chg60d": 28.08,
-          "pe": 32.57,
-          "pb": 4.19,
-          "totalMv": 3156000000,
-          "turnoverRate": 9.19,
-          "volumeRatio": 0.98,
-          "high52w": 12.07,
-          "low52w": 6.85,
+          "price": 14.77,
+          "changePct": 0.54,
+          "chg60d": 29.45,
+          "pe": 36.29,
+          "pb": 2.61,
+          "totalMv": 13746000000,
+          "turnoverRate": 4.97,
+          "volumeRatio": 0.72,
+          "high52w": 19.6,
+          "low52w": 10.23,
           "dimensions": {
             "industry": {
               "label": "其他/待分类",
               "tier": 5
             },
             "valuation": {
-              "label": "✅ PE 20-35 合理",
-              "tier": 2
+              "label": "⚠️ PE 35-60 偏高",
+              "tier": 3
             },
             "capital": {
               "label": "未单独分析",
@@ -125,14 +353,14 @@
           "name": "众捷股份",
           "market": "创业板",
           "marketSubType": "sz_cyb",
-          "price": 28.2,
-          "changePct": 3.18,
-          "chg60d": 21.76,
-          "pe": 166.1,
-          "pb": 3.54,
-          "totalMv": 3429000000,
-          "turnoverRate": 14.59,
-          "volumeRatio": 3.43,
+          "price": 30.17,
+          "changePct": 6.99,
+          "chg60d": 27.3,
+          "pe": 177.7,
+          "pb": 3.78,
+          "totalMv": 3669000000,
+          "turnoverRate": 12.7,
+          "volumeRatio": 1.99,
           "high52w": 49.92,
           "low52w": 19.6,
           "dimensions": {
@@ -159,20 +387,20 @@
           }
         },
         {
-          "code": "sz300960",
-          "name": "通业科技",
+          "code": "sz300952",
+          "name": "恒辉安防",
           "market": "创业板",
           "marketSubType": "sz_cyb",
-          "price": 19.7,
-          "changePct": 8.9,
-          "chg60d": 21.53,
-          "pe": 72.29,
-          "pb": 4.5,
-          "totalMv": 2859000000,
-          "turnoverRate": 6.19,
-          "volumeRatio": 2.66,
-          "high52w": 29.67,
-          "low52w": 13.33,
+          "price": 20.05,
+          "changePct": 9.62,
+          "chg60d": 25.94,
+          "pe": 69,
+          "pb": 2.76,
+          "totalMv": 4838000000,
+          "turnoverRate": 10.6,
+          "volumeRatio": 1.76,
+          "high52w": 39.85,
+          "low52w": 13.88,
           "dimensions": {
             "industry": {
               "label": "其他/待分类",
@@ -197,134 +425,20 @@
           }
         },
         {
-          "code": "sz300406",
-          "name": "九强生物",
+          "code": "sz300770",
+          "name": "新媒股份",
           "market": "创业板",
           "marketSubType": "sz_cyb",
-          "price": 13.06,
-          "changePct": 1.16,
-          "chg60d": 15.78,
-          "pe": 30.54,
-          "pb": 2.21,
-          "totalMv": 7655000000,
-          "turnoverRate": 0.95,
-          "volumeRatio": 0.88,
-          "high52w": 15.21,
-          "low52w": 10.37,
-          "dimensions": {
-            "industry": {
-              "label": "其他/待分类",
-              "tier": 5
-            },
-            "valuation": {
-              "label": "✅ PE 20-35 合理",
-              "tier": 2
-            },
-            "capital": {
-              "label": "未单独分析",
-              "tier": 3
-            },
-            "fundamental": {
-              "label": "未深入分析",
-              "tier": 3
-            },
-            "shortTerm": {
-              "label": "非本周主线标的",
-              "tier": 3
-            }
-          }
-        },
-        {
-          "code": "sz300667",
-          "name": "必创科技",
-          "market": "创业板",
-          "marketSubType": "sz_cyb",
-          "price": 16.48,
-          "changePct": 8.99,
-          "chg60d": 12.03,
-          "pe": -47.89,
-          "pb": 3.18,
-          "totalMv": 3372000000,
-          "turnoverRate": 16.24,
-          "volumeRatio": 4.83,
-          "high52w": 21.68,
-          "low52w": 11.45,
-          "dimensions": {
-            "industry": {
-              "label": "其他/待分类",
-              "tier": 5
-            },
-            "valuation": {
-              "label": "⚠️ 亏损不可估值",
-              "tier": 5
-            },
-            "capital": {
-              "label": "未单独分析",
-              "tier": 3
-            },
-            "fundamental": {
-              "label": "未深入分析",
-              "tier": 3
-            },
-            "shortTerm": {
-              "label": "非本周主线标的",
-              "tier": 3
-            }
-          }
-        },
-        {
-          "code": "sz301608",
-          "name": "博实结",
-          "market": "创业板",
-          "marketSubType": "sz_cyb",
-          "price": 52.01,
-          "changePct": 4.86,
-          "chg60d": 9.37,
-          "pe": 28.08,
-          "pb": 3.04,
-          "totalMv": 6895999999.999999,
-          "turnoverRate": 11.3,
-          "volumeRatio": 3.52,
-          "high52w": 71.1,
-          "low52w": 36.76,
-          "dimensions": {
-            "industry": {
-              "label": "其他/待分类",
-              "tier": 5
-            },
-            "valuation": {
-              "label": "✅ PE 20-35 合理",
-              "tier": 2
-            },
-            "capital": {
-              "label": "未单独分析",
-              "tier": 3
-            },
-            "fundamental": {
-              "label": "未深入分析",
-              "tier": 3
-            },
-            "shortTerm": {
-              "label": "非本周主线标的",
-              "tier": 3
-            }
-          }
-        },
-        {
-          "code": "sz300470",
-          "name": "中密控股",
-          "market": "创业板",
-          "marketSubType": "sz_cyb",
-          "price": 29.01,
-          "changePct": 1.65,
-          "chg60d": 9.1,
-          "pe": 17.79,
-          "pb": 2.05,
-          "totalMv": 6032000000,
-          "turnoverRate": 3.02,
-          "volumeRatio": 1.98,
-          "high52w": 40,
-          "low52w": 25.18,
+          "price": 40.1,
+          "changePct": 2.61,
+          "chg60d": 23.2,
+          "pe": 14.91,
+          "pb": 2.67,
+          "totalMv": 9136000000,
+          "turnoverRate": 1.23,
+          "volumeRatio": 1.05,
+          "high52w": 48.75,
+          "low52w": 29.02,
           "dimensions": {
             "industry": {
               "label": "其他/待分类",
@@ -349,18 +463,246 @@
           }
         },
         {
+          "code": "sz300017",
+          "name": "网宿科技",
+          "market": "创业板",
+          "marketSubType": "sz_cyb",
+          "price": 18.57,
+          "changePct": 5.87,
+          "chg60d": 22.57,
+          "pe": 60.93,
+          "pb": 4.51,
+          "totalMv": 46345000000,
+          "turnoverRate": 6.22,
+          "volumeRatio": 1.44,
+          "high52w": 23.77,
+          "low52w": 9.62,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "🔴 PE 60-150 贵",
+              "tier": 4
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
+          "code": "sz301525",
+          "name": "儒竞科技",
+          "market": "创业板",
+          "marketSubType": "sz_cyb",
+          "price": 47.17,
+          "changePct": 2.39,
+          "chg60d": 22.36,
+          "pe": 130.06,
+          "pb": 1.91,
+          "totalMv": 6228000000,
+          "turnoverRate": 3.78,
+          "volumeRatio": 0.73,
+          "high52w": 76.05,
+          "low52w": 34.96,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "🔴 PE 60-150 贵",
+              "tier": 4
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
+          "code": "sz301596",
+          "name": "瑞迪智驱",
+          "market": "创业板",
+          "marketSubType": "sz_cyb",
+          "price": 56.99,
+          "changePct": 2.35,
+          "chg60d": 21.67,
+          "pe": 57.54,
+          "pb": 6.51,
+          "totalMv": 6157000000,
+          "turnoverRate": 10.9,
+          "volumeRatio": 0.79,
+          "high52w": 67,
+          "low52w": 38.08,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "⚠️ PE 35-60 偏高",
+              "tier": 3
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
+          "code": "sz301606",
+          "name": "绿联科技",
+          "market": "创业板",
+          "marketSubType": "sz_cyb",
+          "price": 66.95,
+          "changePct": 0.15,
+          "chg60d": 21.57,
+          "pe": 29.52,
+          "pb": 7.23,
+          "totalMv": 27777999999.999996,
+          "turnoverRate": 1.9,
+          "volumeRatio": 0.86,
+          "high52w": 92.4,
+          "low52w": 41.76,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "✅ PE 20-35 合理",
+              "tier": 2
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
+          "code": "sz300946",
+          "name": "恒而达",
+          "market": "创业板",
+          "marketSubType": "sz_cyb",
+          "price": 44,
+          "changePct": 12.22,
+          "chg60d": 20.81,
+          "pe": 232.02,
+          "pb": 5.76,
+          "totalMv": 6864000000,
+          "turnoverRate": 11.74,
+          "volumeRatio": 1.46,
+          "high52w": 58.52,
+          "low52w": 25.4,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "🔴 PE>150 极贵",
+              "tier": 5
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
+          "code": "sz301062",
+          "name": "上海艾录",
+          "market": "创业板",
+          "marketSubType": "sz_cyb",
+          "price": 8.13,
+          "changePct": 2.78,
+          "chg60d": 15.48,
+          "pe": -63.49,
+          "pb": 2.61,
+          "totalMv": 3522999999.9999995,
+          "turnoverRate": 3.89,
+          "volumeRatio": 0.88,
+          "high52w": 10.54,
+          "low52w": 4.82,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "⚠️ 亏损不可估值",
+              "tier": 5
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
           "code": "sz300759",
           "name": "康龙化成",
           "market": "创业板",
           "marketSubType": "sz_cyb",
-          "price": 47.49,
-          "changePct": 3.69,
-          "chg60d": 8.55,
-          "pe": 49.29,
-          "pb": 5.19,
-          "totalMv": 87253000000,
-          "turnoverRate": 2.24,
-          "volumeRatio": 1.49,
+          "price": 49.75,
+          "changePct": 4.76,
+          "chg60d": 14.9,
+          "pe": 51.64,
+          "pb": 5.44,
+          "totalMv": 91405000000,
+          "turnoverRate": 2.9,
+          "volumeRatio": 1.76,
           "high52w": 53.57,
           "low52w": 20.81,
           "dimensions": {
@@ -387,28 +729,66 @@
           }
         },
         {
-          "code": "sz300628",
-          "name": "亿联网络",
+          "code": "sz301234",
+          "name": "五洲医疗",
           "market": "创业板",
           "marketSubType": "sz_cyb",
-          "price": 44,
-          "changePct": 1.38,
-          "chg60d": 7.34,
-          "pe": 19.1,
-          "pb": 5.98,
-          "totalMv": 55744000000.00001,
-          "turnoverRate": 1.06,
-          "volumeRatio": 0.57,
-          "high52w": 44.48,
-          "low52w": 29.61,
+          "price": 128.9,
+          "changePct": 5.93,
+          "chg60d": 12.92,
+          "pe": 489.23,
+          "pb": 11.46,
+          "totalMv": 8765000000,
+          "turnoverRate": 4.88,
+          "volumeRatio": 1.04,
+          "high52w": 157.57,
+          "low52w": 31.8,
           "dimensions": {
             "industry": {
               "label": "其他/待分类",
               "tier": 5
             },
             "valuation": {
-              "label": "✅ PE<20 低估",
-              "tier": 1
+              "label": "🔴 PE>150 极贵",
+              "tier": 5
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
+          "code": "sz300532",
+          "name": "今天国际",
+          "market": "创业板",
+          "marketSubType": "sz_cyb",
+          "price": 7.91,
+          "changePct": 2.73,
+          "chg60d": 12.84,
+          "pe": 20.76,
+          "pb": 2.61,
+          "totalMv": 5028000000,
+          "turnoverRate": 1.77,
+          "volumeRatio": 0.9,
+          "high52w": 9.09,
+          "low52w": 6.01,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "✅ PE 20-35 合理",
+              "tier": 2
             },
             "capital": {
               "label": "未单独分析",
@@ -429,14 +809,14 @@
           "name": "华信新材",
           "market": "创业板",
           "marketSubType": "sz_cyb",
-          "price": 19.04,
-          "changePct": 1.71,
-          "chg60d": 7.27,
-          "pe": 38.04,
-          "pb": 2.59,
-          "totalMv": 1957000000,
-          "turnoverRate": 2.01,
-          "volumeRatio": 1.31,
+          "price": 19.91,
+          "changePct": 4.57,
+          "chg60d": 11.67,
+          "pe": 39.78,
+          "pb": 2.71,
+          "totalMv": 2046000000,
+          "turnoverRate": 2.04,
+          "volumeRatio": 1.27,
           "high52w": 25.77,
           "low52w": 14.28,
           "dimensions": {
@@ -463,180 +843,28 @@
           }
         },
         {
-          "code": "sz300531",
-          "name": "优博讯",
+          "code": "sz301363",
+          "name": "美好医疗",
           "market": "创业板",
           "marketSubType": "sz_cyb",
-          "price": 16.18,
-          "changePct": 1.31,
-          "chg60d": 6.94,
-          "pe": 33.09,
-          "pb": 3.4,
-          "totalMv": 5195000000,
-          "turnoverRate": 3.99,
-          "volumeRatio": 1.38,
-          "high52w": 21.31,
-          "low52w": 12.06,
+          "price": 17.3,
+          "changePct": 0.64,
+          "chg60d": 11.4,
+          "pe": 44.63,
+          "pb": 3.68,
+          "totalMv": 13769999999.999998,
+          "turnoverRate": 3.06,
+          "volumeRatio": 0.89,
+          "high52w": 30.74,
+          "low52w": 12.85,
           "dimensions": {
             "industry": {
               "label": "其他/待分类",
               "tier": 5
             },
             "valuation": {
-              "label": "✅ PE 20-35 合理",
-              "tier": 2
-            },
-            "capital": {
-              "label": "未单独分析",
+              "label": "⚠️ PE 35-60 偏高",
               "tier": 3
-            },
-            "fundamental": {
-              "label": "未深入分析",
-              "tier": 3
-            },
-            "shortTerm": {
-              "label": "非本周主线标的",
-              "tier": 3
-            }
-          }
-        },
-        {
-          "code": "sz301215",
-          "name": "中汽股份",
-          "market": "创业板",
-          "marketSubType": "sz_cyb",
-          "price": 5.51,
-          "changePct": 0.73,
-          "chg60d": 5.15,
-          "pe": 27.09,
-          "pb": 2.44,
-          "totalMv": 7295000000,
-          "turnoverRate": 0.63,
-          "volumeRatio": 0.58,
-          "high52w": 7.31,
-          "low52w": 4.7,
-          "dimensions": {
-            "industry": {
-              "label": "其他/待分类",
-              "tier": 5
-            },
-            "valuation": {
-              "label": "✅ PE 20-35 合理",
-              "tier": 2
-            },
-            "capital": {
-              "label": "未单独分析",
-              "tier": 3
-            },
-            "fundamental": {
-              "label": "未深入分析",
-              "tier": 3
-            },
-            "shortTerm": {
-              "label": "非本周主线标的",
-              "tier": 3
-            }
-          }
-        },
-        {
-          "code": "sz300705",
-          "name": "九典制药",
-          "market": "创业板",
-          "marketSubType": "sz_cyb",
-          "price": 11.04,
-          "changePct": 5.85,
-          "chg60d": 4.84,
-          "pe": 18.03,
-          "pb": 2.09,
-          "totalMv": 5523000000,
-          "turnoverRate": 4.46,
-          "volumeRatio": 3.17,
-          "high52w": 15.83,
-          "low52w": 9.01,
-          "dimensions": {
-            "industry": {
-              "label": "其他/待分类",
-              "tier": 5
-            },
-            "valuation": {
-              "label": "✅ PE<20 低估",
-              "tier": 1
-            },
-            "capital": {
-              "label": "未单独分析",
-              "tier": 3
-            },
-            "fundamental": {
-              "label": "未深入分析",
-              "tier": 3
-            },
-            "shortTerm": {
-              "label": "非本周主线标的",
-              "tier": 3
-            }
-          }
-        },
-        {
-          "code": "sz300877",
-          "name": "金春股份",
-          "market": "创业板",
-          "marketSubType": "sz_cyb",
-          "price": 28.3,
-          "changePct": 3.85,
-          "chg60d": 4.66,
-          "pe": 102.98,
-          "pb": 2.06,
-          "totalMv": 3396000000,
-          "turnoverRate": 2.91,
-          "volumeRatio": 2.65,
-          "high52w": 34.96,
-          "low52w": 21.42,
-          "dimensions": {
-            "industry": {
-              "label": "其他/待分类",
-              "tier": 5
-            },
-            "valuation": {
-              "label": "🔴 PE 60-150 贵",
-              "tier": 4
-            },
-            "capital": {
-              "label": "未单独分析",
-              "tier": 3
-            },
-            "fundamental": {
-              "label": "未深入分析",
-              "tier": 3
-            },
-            "shortTerm": {
-              "label": "非本周主线标的",
-              "tier": 3
-            }
-          }
-        },
-        {
-          "code": "sz300962",
-          "name": "中金辐照",
-          "market": "创业板",
-          "marketSubType": "sz_cyb",
-          "price": 13.17,
-          "changePct": 3.7,
-          "chg60d": 4.61,
-          "pe": 19.53,
-          "pb": 3.01,
-          "totalMv": 3477000000.0000005,
-          "turnoverRate": 2.92,
-          "volumeRatio": 2.68,
-          "high52w": 19.36,
-          "low52w": 11.06,
-          "dimensions": {
-            "industry": {
-              "label": "其他/待分类",
-              "tier": 5
-            },
-            "valuation": {
-              "label": "✅ PE<20 低估",
-              "tier": 1
             },
             "capital": {
               "label": "未单独分析",
@@ -657,14 +885,14 @@
           "name": "阿尔特",
           "market": "创业板",
           "marketSubType": "sz_cyb",
-          "price": 13.51,
-          "changePct": 0.6,
-          "chg60d": 4.24,
-          "pe": -105.68,
-          "pb": 3.21,
-          "totalMv": 6686000000,
-          "turnoverRate": 13.17,
-          "volumeRatio": 1.48,
+          "price": 14.6,
+          "changePct": 8.07,
+          "chg60d": 11.37,
+          "pe": -114.21,
+          "pb": 3.47,
+          "totalMv": 7225000000,
+          "turnoverRate": 14.15,
+          "volumeRatio": 1.35,
           "high52w": 18.2,
           "low52w": 7.9,
           "dimensions": {
@@ -691,18 +919,170 @@
           }
         },
         {
+          "code": "sz300407",
+          "name": "凯发电气",
+          "market": "创业板",
+          "marketSubType": "sz_cyb",
+          "price": 11.75,
+          "changePct": 2.62,
+          "chg60d": 11.16,
+          "pe": 60.76,
+          "pb": 1.86,
+          "totalMv": 4071000000,
+          "turnoverRate": 2.6,
+          "volumeRatio": 0.75,
+          "high52w": 14.6,
+          "low52w": 8.7,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "🔴 PE 60-150 贵",
+              "tier": 4
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
+          "code": "sz300124",
+          "name": "汇川技术",
+          "market": "创业板",
+          "marketSubType": "sz_cyb",
+          "price": 57.36,
+          "changePct": 1.31,
+          "chg60d": 9.91,
+          "pe": 29.95,
+          "pb": 4.12,
+          "totalMv": 155542000000,
+          "turnoverRate": 0.96,
+          "volumeRatio": 0.81,
+          "high52w": 83.29,
+          "low52w": 48.24,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "✅ PE 20-35 合理",
+              "tier": 2
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
+          "code": "sz301608",
+          "name": "博实结",
+          "market": "创业板",
+          "marketSubType": "sz_cyb",
+          "price": 54.84,
+          "changePct": 5.44,
+          "chg60d": 9.28,
+          "pe": 29.61,
+          "pb": 3.21,
+          "totalMv": 7272000000,
+          "turnoverRate": 11.9,
+          "volumeRatio": 2.35,
+          "high52w": 71.1,
+          "low52w": 36.76,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "✅ PE 20-35 合理",
+              "tier": 2
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
+          "code": "sz300815",
+          "name": "玉禾田",
+          "market": "创业板",
+          "marketSubType": "sz_cyb",
+          "price": 16.74,
+          "changePct": 1.95,
+          "chg60d": 9.27,
+          "pe": 10.83,
+          "pb": 1.39,
+          "totalMv": 6672000000,
+          "turnoverRate": 1.6,
+          "volumeRatio": 0.67,
+          "high52w": 27,
+          "low52w": 13.91,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "✅ PE<20 低估",
+              "tier": 1
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
           "code": "sz301180",
           "name": "万祥科技",
           "market": "创业板",
           "marketSubType": "sz_cyb",
-          "price": 11.92,
-          "changePct": 3.29,
-          "chg60d": 4.1,
-          "pe": 1243.1,
-          "pb": 3.59,
-          "totalMv": 4768000000,
-          "turnoverRate": 4.93,
-          "volumeRatio": 2.47,
+          "price": 12.48,
+          "changePct": 4.7,
+          "chg60d": 8.71,
+          "pe": 1301.5,
+          "pb": 3.76,
+          "totalMv": 4992000000,
+          "turnoverRate": 5.59,
+          "volumeRatio": 2.12,
           "high52w": 23.44,
           "low52w": 9.19,
           "dimensions": {
@@ -729,20 +1109,400 @@
           }
         },
         {
+          "code": "sz300793",
+          "name": "佳禾智能",
+          "market": "创业板",
+          "marketSubType": "sz_cyb",
+          "price": 12.7,
+          "changePct": 3.08,
+          "chg60d": 8.55,
+          "pe": -30.81,
+          "pb": 1.69,
+          "totalMv": 4833000000,
+          "turnoverRate": 3.34,
+          "volumeRatio": 0.79,
+          "high52w": 18.86,
+          "low52w": 9.73,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "⚠️ 亏损不可估值",
+              "tier": 5
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
+          "code": "sz300415",
+          "name": "伊之密",
+          "market": "创业板",
+          "marketSubType": "sz_cyb",
+          "price": 20.48,
+          "changePct": 5.89,
+          "chg60d": 8.42,
+          "pe": 15.74,
+          "pb": 2.78,
+          "totalMv": 9596000000,
+          "turnoverRate": 4.74,
+          "volumeRatio": 2.2,
+          "high52w": 28.19,
+          "low52w": 15.56,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "✅ PE<20 低估",
+              "tier": 1
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
+          "code": "sz300531",
+          "name": "优博讯",
+          "market": "创业板",
+          "marketSubType": "sz_cyb",
+          "price": 16.63,
+          "changePct": 2.78,
+          "chg60d": 7.99,
+          "pe": 34.01,
+          "pb": 3.49,
+          "totalMv": 5340000000,
+          "turnoverRate": 4.7,
+          "volumeRatio": 1.45,
+          "high52w": 21.31,
+          "low52w": 12.06,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "✅ PE 20-35 合理",
+              "tier": 2
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
+          "code": "sz301600",
+          "name": "慧翰股份",
+          "market": "创业板",
+          "marketSubType": "sz_cyb",
+          "price": 83.85,
+          "changePct": 7.25,
+          "chg60d": 7.36,
+          "pe": 81.44,
+          "pb": 6.95,
+          "totalMv": 8764000000,
+          "turnoverRate": 6.69,
+          "volumeRatio": 1.21,
+          "high52w": 146.3,
+          "low52w": 54.29,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "🔴 PE 60-150 贵",
+              "tier": 4
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
+          "code": "sz300454",
+          "name": "深信服",
+          "market": "创业板",
+          "marketSubType": "sz_cyb",
+          "price": 152.95,
+          "changePct": 7.06,
+          "chg60d": 6.91,
+          "pe": 62.91,
+          "pb": 5.69,
+          "totalMv": 66007000000.00001,
+          "turnoverRate": 6.19,
+          "volumeRatio": 1.9,
+          "high52w": 187.89,
+          "low52w": 88.25,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "🔴 PE 60-150 贵",
+              "tier": 4
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
+          "code": "sz301121",
+          "name": "紫建电子",
+          "market": "创业板",
+          "marketSubType": "sz_cyb",
+          "price": 37.49,
+          "changePct": 4.4,
+          "chg60d": 6.45,
+          "pe": 89.36,
+          "pb": 2.51,
+          "totalMv": 3704999999.9999995,
+          "turnoverRate": 2.86,
+          "volumeRatio": 0.82,
+          "high52w": 42.85,
+          "low52w": 27,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "🔴 PE 60-150 贵",
+              "tier": 4
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
+          "code": "sz301097",
+          "name": "天益医疗",
+          "market": "创业板",
+          "marketSubType": "sz_cyb",
+          "price": 35.73,
+          "changePct": 4.63,
+          "chg60d": 6.15,
+          "pe": 356.68,
+          "pb": 2.8,
+          "totalMv": 2916000000,
+          "turnoverRate": 2.4,
+          "volumeRatio": 1.06,
+          "high52w": 46.34,
+          "low52w": 26,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "🔴 PE>150 极贵",
+              "tier": 5
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
+          "code": "sz301381",
+          "name": "赛维时代",
+          "market": "创业板",
+          "marketSubType": "sz_cyb",
+          "price": 25.35,
+          "changePct": 3.47,
+          "chg60d": 5.58,
+          "pe": 32.63,
+          "pb": 3.62,
+          "totalMv": 10304000000,
+          "turnoverRate": 1.34,
+          "volumeRatio": 1.18,
+          "high52w": 26.58,
+          "low52w": 16.28,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "✅ PE 20-35 合理",
+              "tier": 2
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
+          "code": "sz300092",
+          "name": "科新机电",
+          "market": "创业板",
+          "marketSubType": "sz_cyb",
+          "price": 11.88,
+          "changePct": 1.37,
+          "chg60d": 4.76,
+          "pe": 64.17,
+          "pb": 1.97,
+          "totalMv": 3254000000,
+          "turnoverRate": 1.53,
+          "volumeRatio": 0.49,
+          "high52w": 20.45,
+          "low52w": 9.56,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "🔴 PE 60-150 贵",
+              "tier": 4
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
           "code": "sz301076",
           "name": "新瀚新材",
           "market": "创业板",
           "marketSubType": "sz_cyb",
-          "price": 21.09,
-          "changePct": 1.64,
-          "chg60d": 3.28,
-          "pe": 73.45,
-          "pb": 4,
-          "totalMv": 4812000000,
-          "turnoverRate": 10.75,
-          "volumeRatio": 2.91,
+          "price": 21.81,
+          "changePct": 3.41,
+          "chg60d": 4.65,
+          "pe": 75.96,
+          "pb": 4.14,
+          "totalMv": 4976000000,
+          "turnoverRate": 6.64,
+          "volumeRatio": 1.22,
           "high52w": 40.67,
           "low52w": 16.07,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "🔴 PE 60-150 贵",
+              "tier": 4
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
+          "code": "sz301510",
+          "name": "固高科技",
+          "market": "创业板",
+          "marketSubType": "sz_cyb",
+          "price": 28.58,
+          "changePct": 1.17,
+          "chg60d": 4.54,
+          "pe": 68.48,
+          "pb": 7.35,
+          "totalMv": 11558000000,
+          "turnoverRate": 3.95,
+          "volumeRatio": 0.8,
+          "high52w": 42.65,
+          "low52w": 22.14,
           "dimensions": {
             "industry": {
               "label": "其他/待分类",
@@ -771,14 +1531,14 @@
           "name": "开立医疗",
           "market": "创业板",
           "marketSubType": "sz_cyb",
-          "price": 19.15,
-          "changePct": 0.58,
-          "chg60d": 3.23,
-          "pe": 46.42,
-          "pb": 2.7,
-          "totalMv": 8136000000,
-          "turnoverRate": 1.22,
-          "volumeRatio": 0.52,
+          "price": 19.84,
+          "changePct": 3.6,
+          "chg60d": 4.42,
+          "pe": 48.09,
+          "pb": 2.8,
+          "totalMv": 8429000000.000001,
+          "turnoverRate": 1.67,
+          "volumeRatio": 0.96,
           "high52w": 29.96,
           "low52w": 16.36,
           "dimensions": {
@@ -805,58 +1565,20 @@
           }
         },
         {
-          "code": "sz301226",
-          "name": "祥明智能",
+          "code": "sz300856",
+          "name": "科思股份",
           "market": "创业板",
           "marketSubType": "sz_cyb",
-          "price": 30.39,
-          "changePct": 1.33,
-          "chg60d": 2.32,
-          "pe": 419.2,
-          "pb": 3.62,
-          "totalMv": 3306000000,
-          "turnoverRate": 4.67,
-          "volumeRatio": 1.88,
-          "high52w": 49.94,
-          "low52w": 21.83,
-          "dimensions": {
-            "industry": {
-              "label": "其他/待分类",
-              "tier": 5
-            },
-            "valuation": {
-              "label": "🔴 PE>150 极贵",
-              "tier": 5
-            },
-            "capital": {
-              "label": "未单独分析",
-              "tier": 3
-            },
-            "fundamental": {
-              "label": "未深入分析",
-              "tier": 3
-            },
-            "shortTerm": {
-              "label": "非本周主线标的",
-              "tier": 3
-            }
-          }
-        },
-        {
-          "code": "sz301199",
-          "name": "迈赫股份",
-          "market": "创业板",
-          "marketSubType": "sz_cyb",
-          "price": 18.28,
-          "changePct": 0.16,
-          "chg60d": 2.28,
-          "pe": 46.69,
-          "pb": 1.79,
-          "totalMv": 3411999999.9999995,
-          "turnoverRate": 0.81,
-          "volumeRatio": 0.91,
-          "high52w": 26.06,
-          "low52w": 15.07,
+          "price": 10.75,
+          "changePct": 1.32,
+          "chg60d": 3.56,
+          "pe": 41.92,
+          "pb": 1.91,
+          "totalMv": 5114000000,
+          "turnoverRate": 0.65,
+          "volumeRatio": 0.76,
+          "high52w": 15.09,
+          "low52w": 9.01,
           "dimensions": {
             "industry": {
               "label": "其他/待分类",
@@ -881,20 +1603,172 @@
           }
         },
         {
-          "code": "sz300415",
-          "name": "伊之密",
+          "code": "sz300918",
+          "name": "南山智尚",
           "market": "创业板",
           "marketSubType": "sz_cyb",
-          "price": 19.34,
-          "changePct": 1.36,
-          "chg60d": 2.27,
-          "pe": 14.87,
-          "pb": 2.62,
-          "totalMv": 9062000000,
-          "turnoverRate": 2.97,
-          "volumeRatio": 1.73,
-          "high52w": 28.19,
-          "low52w": 15.56,
+          "price": 11.13,
+          "changePct": 13.34,
+          "chg60d": 3.47,
+          "pe": 51.52,
+          "pb": 1.44,
+          "totalMv": 5633000000,
+          "turnoverRate": 5.9,
+          "volumeRatio": 2.66,
+          "high52w": 21.43,
+          "low52w": 7.99,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "⚠️ PE 35-60 偏高",
+              "tier": 3
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
+          "code": "sz300877",
+          "name": "金春股份",
+          "market": "创业板",
+          "marketSubType": "sz_cyb",
+          "price": 28.45,
+          "changePct": 0.53,
+          "chg60d": 3.19,
+          "pe": 103.53,
+          "pb": 2.08,
+          "totalMv": 3414000000,
+          "turnoverRate": 2,
+          "volumeRatio": 1.35,
+          "high52w": 34.96,
+          "low52w": 21.42,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "🔴 PE 60-150 贵",
+              "tier": 4
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
+          "code": "sz301017",
+          "name": "漱玉平民",
+          "market": "创业板",
+          "marketSubType": "sz_cyb",
+          "price": 12.71,
+          "changePct": 2.17,
+          "chg60d": 2.25,
+          "pe": 191.66,
+          "pb": 2.59,
+          "totalMv": 5155000000,
+          "turnoverRate": 1.78,
+          "volumeRatio": 0.77,
+          "high52w": 22.97,
+          "low52w": 9.34,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "🔴 PE>150 极贵",
+              "tier": 5
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
+          "code": "sz300733",
+          "name": "西菱动力",
+          "market": "创业板",
+          "marketSubType": "sz_cyb",
+          "price": 13.9,
+          "changePct": 2.28,
+          "chg60d": 2.21,
+          "pe": 55.42,
+          "pb": 3.08,
+          "totalMv": 5513000000,
+          "turnoverRate": 1.74,
+          "volumeRatio": 0.72,
+          "high52w": 16.7,
+          "low52w": 10.71,
+          "dimensions": {
+            "industry": {
+              "label": "汽车发动机零部件",
+              "tier": 4
+            },
+            "valuation": {
+              "label": "⚠️ PE 35-60 偏高",
+              "tier": 3
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
+          "code": "sz300320",
+          "name": "海达股份",
+          "market": "创业板",
+          "marketSubType": "sz_cyb",
+          "price": 8.48,
+          "changePct": 5.87,
+          "chg60d": 1.68,
+          "pe": 19.88,
+          "pb": 1.9,
+          "totalMv": 5098000000,
+          "turnoverRate": 3.69,
+          "volumeRatio": 2.27,
+          "high52w": 11.89,
+          "low52w": 6.48,
           "dimensions": {
             "industry": {
               "label": "其他/待分类",
@@ -919,20 +1793,96 @@
           }
         },
         {
-          "code": "sz301017",
-          "name": "漱玉平民",
+          "code": "sz300973",
+          "name": "立高食品",
           "market": "创业板",
           "marketSubType": "sz_cyb",
-          "price": 12.44,
-          "changePct": 0.97,
-          "chg60d": 2.13,
-          "pe": 187.59,
-          "pb": 2.53,
-          "totalMv": 5046000000,
-          "turnoverRate": 1.87,
-          "volumeRatio": 0.76,
-          "high52w": 22.97,
-          "low52w": 9.34,
+          "price": 25.45,
+          "changePct": 1.52,
+          "chg60d": 1.56,
+          "pe": 20.99,
+          "pb": 1.71,
+          "totalMv": 4310000000,
+          "turnoverRate": 2.3,
+          "volumeRatio": 0.47,
+          "high52w": 46.97,
+          "low52w": 19.94,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "✅ PE 20-35 合理",
+              "tier": 2
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
+          "code": "sz300421",
+          "name": "力星股份",
+          "market": "创业板",
+          "marketSubType": "sz_cyb",
+          "price": 17.45,
+          "changePct": 4.37,
+          "chg60d": 1.28,
+          "pe": 139.59,
+          "pb": 4.07,
+          "totalMv": 5131000000,
+          "turnoverRate": 8.16,
+          "volumeRatio": 0.8,
+          "high52w": 38.86,
+          "low52w": 12.39,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "🔴 PE 60-150 贵",
+              "tier": 4
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
+          "code": "sz300079",
+          "name": "数码视讯",
+          "market": "创业板",
+          "marketSubType": "sz_cyb",
+          "price": 4.85,
+          "changePct": 3.63,
+          "chg60d": 1.25,
+          "pe": 162.96,
+          "pb": 1.7,
+          "totalMv": 6916000000,
+          "turnoverRate": 2.49,
+          "volumeRatio": 1.61,
+          "high52w": 7.16,
+          "low52w": 3.98,
           "dimensions": {
             "industry": {
               "label": "其他/待分类",
@@ -961,14 +1911,14 @@
           "name": "电科院",
           "market": "创业板",
           "marketSubType": "sz_cyb",
-          "price": 6.31,
-          "changePct": 7.5,
-          "chg60d": 0.86,
-          "pe": 81.64,
-          "pb": 2.35,
-          "totalMv": 4727000000,
-          "turnoverRate": 7.75,
-          "volumeRatio": 1.31,
+          "price": 6.39,
+          "changePct": 1.27,
+          "chg60d": 0.84,
+          "pe": 82.68,
+          "pb": 2.38,
+          "totalMv": 4787000000,
+          "turnoverRate": 6.59,
+          "volumeRatio": 1.06,
           "high52w": 11.31,
           "low52w": 4.48,
           "dimensions": {
@@ -995,64 +1945,20 @@
           }
         },
         {
-          "code": "sz300358",
-          "name": "楚天科技",
+          "code": "sz300638",
+          "name": "广和通",
           "market": "创业板",
           "marketSubType": "sz_cyb",
-          "price": 8.15,
-          "changePct": 0.74,
-          "chg60d": 0.37,
-          "pe": 14.21,
-          "pb": 1.04,
-          "totalMv": 5828000000,
-          "turnoverRate": 1.79,
-          "volumeRatio": 1.15,
-          "high52w": 13.55,
-          "low52w": 7.14,
-          "dimensions": {
-            "industry": {
-              "label": "其他/待分类",
-              "tier": 5
-            },
-            "valuation": {
-              "label": "✅ PE<20 低估",
-              "tier": 1
-            },
-            "capital": {
-              "label": "未单独分析",
-              "tier": 3
-            },
-            "fundamental": {
-              "label": "未深入分析",
-              "tier": 3
-            },
-            "shortTerm": {
-              "label": "非本周主线标的",
-              "tier": 3
-            }
-          }
-        }
-      ],
-      "count": 27
-    },
-    "深圳主板": {
-      "type": "sz_main",
-      "stocks": [
-        {
-          "code": "sz002724",
-          "name": "海洋王",
-          "market": "深圳主板",
-          "marketSubType": "sz_main",
-          "price": 11.59,
-          "changePct": 9.96,
-          "chg60d": 69.69,
-          "pe": 75.83,
-          "pb": 3.26,
-          "totalMv": 8942000000,
-          "turnoverRate": 10.9,
-          "volumeRatio": 0.67,
-          "high52w": 14.8,
-          "low52w": 4.66,
+          "price": 19.92,
+          "changePct": 1.79,
+          "chg60d": 0.66,
+          "pe": 86.35,
+          "pb": 2.9,
+          "totalMv": 17897000000,
+          "turnoverRate": 11.98,
+          "volumeRatio": 1.11,
+          "high52w": 36.14,
+          "low52w": 15.6,
           "dimensions": {
             "industry": {
               "label": "其他/待分类",
@@ -1077,28 +1983,28 @@
           }
         },
         {
-          "code": "sz000888",
-          "name": "峨眉山A",
-          "market": "深圳主板",
-          "marketSubType": "sz_main",
-          "price": 14.96,
-          "changePct": 10,
-          "chg60d": 62.08,
-          "pe": 39.62,
-          "pb": 2.82,
-          "totalMv": 7883000000,
-          "turnoverRate": 10.57,
-          "volumeRatio": 0.43,
-          "high52w": 16.54,
-          "low52w": 8.5,
+          "code": "sz300119",
+          "name": "瑞普生物",
+          "market": "创业板",
+          "marketSubType": "sz_cyb",
+          "price": 16.85,
+          "changePct": 1.69,
+          "chg60d": 0.54,
+          "pe": 23.23,
+          "pb": 1.63,
+          "totalMv": 7831000000,
+          "turnoverRate": 0.96,
+          "volumeRatio": 1.12,
+          "high52w": 21.12,
+          "low52w": 13.91,
           "dimensions": {
             "industry": {
               "label": "其他/待分类",
               "tier": 5
             },
             "valuation": {
-              "label": "⚠️ PE 35-60 偏高",
-              "tier": 3
+              "label": "✅ PE 20-35 合理",
+              "tier": 2
             },
             "capital": {
               "label": "未单独分析",
@@ -1115,20 +2021,178 @@
           }
         },
         {
-          "code": "sz002032",
-          "name": "苏泊尔",
+          "code": "sz301361",
+          "name": "众智科技",
+          "market": "创业板",
+          "marketSubType": "sz_cyb",
+          "price": 26.88,
+          "changePct": 3.07,
+          "chg60d": 0.41,
+          "pe": 31.34,
+          "pb": 2.46,
+          "totalMv": 3127000000,
+          "turnoverRate": 2.18,
+          "volumeRatio": 1.02,
+          "high52w": 52.05,
+          "low52w": 22.44,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "✅ PE 20-35 合理",
+              "tier": 2
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
+          "code": "sz301275",
+          "name": "汉朔科技",
+          "market": "创业板",
+          "marketSubType": "sz_cyb",
+          "price": 41.47,
+          "changePct": 2.55,
+          "chg60d": 0.07,
+          "pe": 28.27,
+          "pb": 4.05,
+          "totalMv": 17517000000,
+          "turnoverRate": 1.62,
+          "volumeRatio": 0.75,
+          "high52w": 83.58,
+          "low52w": 34.52,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "✅ PE 20-35 合理",
+              "tier": 2
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
+          "code": "sz300921",
+          "name": "南凌科技",
+          "market": "创业板",
+          "marketSubType": "sz_cyb",
+          "price": 16.06,
+          "changePct": 20.03,
+          "chg60d": 0.06,
+          "pe": 130.9,
+          "pb": 4.92,
+          "totalMv": 4122999999.9999995,
+          "turnoverRate": 24.83,
+          "volumeRatio": 4.06,
+          "high52w": 24.63,
+          "low52w": 10.6,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "🔴 PE 60-150 贵",
+              "tier": 4
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        }
+      ],
+      "count": 56
+    },
+    "深圳主板": {
+      "type": "sz_main",
+      "stocks": [
+        {
+          "code": "sz003021",
+          "name": "兆威机电",
           "market": "深圳主板",
           "marketSubType": "sz_main",
-          "price": 58.11,
-          "changePct": 3.79,
-          "chg60d": 45.31,
-          "pe": 23.12,
-          "pb": 8.49,
-          "totalMv": 46324000000,
-          "turnoverRate": 0.69,
-          "volumeRatio": 0.67,
-          "high52w": 60.77,
-          "low52w": 38.03,
+          "price": 110,
+          "changePct": 8.01,
+          "chg60d": 59.47,
+          "pe": 150.72,
+          "pb": 5.78,
+          "totalMv": 29489000000,
+          "turnoverRate": 9.76,
+          "volumeRatio": 1.29,
+          "high52w": 136.82,
+          "low52w": 59.52,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "🔴 PE>150 极贵",
+              "tier": 5
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
+          "code": "sz000700",
+          "name": "模塑科技",
+          "market": "深圳主板",
+          "marketSubType": "sz_main",
+          "price": 18.34,
+          "changePct": 3.21,
+          "chg60d": 56.12,
+          "pe": 29.4,
+          "pb": 4.12,
+          "totalMv": 16836000000.000002,
+          "turnoverRate": 7.7,
+          "volumeRatio": 0.89,
+          "high52w": 19.62,
+          "low52w": 9.24,
           "dimensions": {
             "industry": {
               "label": "其他/待分类",
@@ -1157,15 +2221,15 @@
           "name": "粤宏远A",
           "market": "深圳主板",
           "marketSubType": "sz_main",
-          "price": 5.07,
-          "changePct": 9.98,
-          "chg60d": 37.4,
-          "pe": 116.82,
-          "pb": 2.03,
-          "totalMv": 3236000000,
-          "turnoverRate": 12.63,
-          "volumeRatio": 2.06,
-          "high52w": 5.07,
+          "price": 5.58,
+          "changePct": 10.06,
+          "chg60d": 49.6,
+          "pe": 128.58,
+          "pb": 2.23,
+          "totalMv": 3561999999.9999995,
+          "turnoverRate": 1.44,
+          "volumeRatio": 0.18,
+          "high52w": 5.58,
           "low52w": 3.26,
           "dimensions": {
             "industry": {
@@ -1191,58 +2255,20 @@
           }
         },
         {
-          "code": "sz002867",
-          "name": "周大生",
+          "code": "sz000026",
+          "name": "飞亚达",
           "market": "深圳主板",
           "marketSubType": "sz_main",
-          "price": 13.38,
-          "changePct": 2.76,
-          "chg60d": 33,
-          "pe": 16.64,
-          "pb": 2.32,
-          "totalMv": 14524000000,
-          "turnoverRate": 1.03,
-          "volumeRatio": 0.56,
-          "high52w": 13.67,
-          "low52w": 9.85,
-          "dimensions": {
-            "industry": {
-              "label": "其他/待分类",
-              "tier": 5
-            },
-            "valuation": {
-              "label": "✅ PE<20 低估",
-              "tier": 1
-            },
-            "capital": {
-              "label": "未单独分析",
-              "tier": 3
-            },
-            "fundamental": {
-              "label": "未深入分析",
-              "tier": 3
-            },
-            "shortTerm": {
-              "label": "非本周主线标的",
-              "tier": 3
-            }
-          }
-        },
-        {
-          "code": "sz002017",
-          "name": "东信和平",
-          "market": "深圳主板",
-          "marketSubType": "sz_main",
-          "price": 18.46,
-          "changePct": 10.01,
-          "chg60d": 30.92,
-          "pe": 62.26,
-          "pb": 5.78,
-          "totalMv": 10715000000,
-          "turnoverRate": 15.58,
+          "price": 29,
+          "changePct": 6.62,
+          "chg60d": 46.54,
+          "pe": 137.05,
+          "pb": 3.44,
+          "totalMv": 11767000000,
+          "turnoverRate": 8.56,
           "volumeRatio": 1.05,
-          "high52w": 29.85,
-          "low52w": 10.12,
+          "high52w": 29.77,
+          "low52w": 12.91,
           "dimensions": {
             "industry": {
               "label": "其他/待分类",
@@ -1267,66 +2293,28 @@
           }
         },
         {
-          "code": "sz002931",
-          "name": "锋龙股份",
+          "code": "sz003013",
+          "name": "地铁设计",
           "market": "深圳主板",
           "marketSubType": "sz_main",
-          "price": 51.6,
-          "changePct": 1.4,
-          "chg60d": 25.85,
-          "pe": 572.47,
-          "pb": 10.98,
-          "totalMv": 11275000000,
-          "turnoverRate": 13.02,
-          "volumeRatio": 1.2,
-          "high52w": 118.05,
-          "low52w": 21.6,
-          "dimensions": {
-            "industry": {
-              "label": "园林机械/零部件",
-              "tier": 5
-            },
-            "valuation": {
-              "label": "🔴 PE>150 极贵",
-              "tier": 5
-            },
-            "capital": {
-              "label": "未单独分析",
-              "tier": 3
-            },
-            "fundamental": {
-              "label": "未深入分析",
-              "tier": 3
-            },
-            "shortTerm": {
-              "label": "非本周主线标的",
-              "tier": 3
-            }
-          }
-        },
-        {
-          "code": "sz002832",
-          "name": "比音勒芬",
-          "market": "深圳主板",
-          "marketSubType": "sz_main",
-          "price": 31.79,
-          "changePct": 0.25,
-          "chg60d": 25.35,
-          "pe": 26.77,
-          "pb": 3.2,
-          "totalMv": 18143000000,
-          "turnoverRate": 1.37,
-          "volumeRatio": 0.61,
-          "high52w": 32.94,
-          "low52w": 14.04,
+          "price": 26.88,
+          "changePct": 7.39,
+          "chg60d": 40.22,
+          "pe": 44.34,
+          "pb": 3.65,
+          "totalMv": 12336000000,
+          "turnoverRate": 5.11,
+          "volumeRatio": 1.09,
+          "high52w": 27.53,
+          "low52w": 12.5,
           "dimensions": {
             "industry": {
               "label": "其他/待分类",
               "tier": 5
             },
             "valuation": {
-              "label": "✅ PE 20-35 合理",
-              "tier": 2
+              "label": "⚠️ PE 35-60 偏高",
+              "tier": 3
             },
             "capital": {
               "label": "未单独分析",
@@ -1347,14 +2335,14 @@
           "name": "海能达",
           "market": "深圳主板",
           "marketSubType": "sz_main",
-          "price": 10.25,
-          "changePct": 9.98,
-          "chg60d": 24.54,
-          "pe": -77.36,
-          "pb": 8.22,
-          "totalMv": 18760000000,
-          "turnoverRate": 1.7,
-          "volumeRatio": 0.5,
+          "price": 11.28,
+          "changePct": 10.05,
+          "chg60d": 36.56,
+          "pe": -85.14,
+          "pb": 9.04,
+          "totalMv": 20645000000,
+          "turnoverRate": 1.28,
+          "volumeRatio": 0.44,
           "high52w": 12.45,
           "low52w": 6.97,
           "dimensions": {
@@ -1381,28 +2369,28 @@
           }
         },
         {
-          "code": "sz001872",
-          "name": "招商港口",
+          "code": "sz002017",
+          "name": "东信和平",
           "market": "深圳主板",
           "marketSubType": "sz_main",
-          "price": 28.29,
-          "changePct": 2.95,
-          "chg60d": 23.11,
-          "pe": 14.12,
-          "pb": 1.07,
-          "totalMv": 70220000000,
-          "turnoverRate": 0.21,
-          "volumeRatio": 1.08,
-          "high52w": 28.45,
-          "low52w": 18.2,
+          "price": 19.17,
+          "changePct": 3.85,
+          "chg60d": 34.81,
+          "pe": 64.66,
+          "pb": 6,
+          "totalMv": 11127000000,
+          "turnoverRate": 21.99,
+          "volumeRatio": 1.44,
+          "high52w": 29.85,
+          "low52w": 10.12,
           "dimensions": {
             "industry": {
               "label": "其他/待分类",
               "tier": 5
             },
             "valuation": {
-              "label": "✅ PE<20 低估",
-              "tier": 1
+              "label": "🔴 PE 60-150 贵",
+              "tier": 4
             },
             "capital": {
               "label": "未单独分析",
@@ -1419,96 +2407,20 @@
           }
         },
         {
-          "code": "sz000498",
-          "name": "山东路桥",
+          "code": "sz002832",
+          "name": "比音勒芬",
           "market": "深圳主板",
           "marketSubType": "sz_main",
-          "price": 6.03,
-          "changePct": 1.34,
-          "chg60d": 22.71,
-          "pe": 5.02,
-          "pb": 0.53,
-          "totalMv": 9361000000,
-          "turnoverRate": 1.2,
-          "volumeRatio": 0.9,
-          "high52w": 6.81,
-          "low52w": 4.48,
-          "dimensions": {
-            "industry": {
-              "label": "其他/待分类",
-              "tier": 5
-            },
-            "valuation": {
-              "label": "✅ PE<20 低估",
-              "tier": 1
-            },
-            "capital": {
-              "label": "未单独分析",
-              "tier": 3
-            },
-            "fundamental": {
-              "label": "未深入分析",
-              "tier": 3
-            },
-            "shortTerm": {
-              "label": "非本周主线标的",
-              "tier": 3
-            }
-          }
-        },
-        {
-          "code": "sz002014",
-          "name": "永新股份",
-          "market": "深圳主板",
-          "marketSubType": "sz_main",
-          "price": 13.32,
-          "changePct": 2.7,
-          "chg60d": 21.31,
-          "pe": 18.5,
-          "pb": 3.32,
-          "totalMv": 8158000000,
-          "turnoverRate": 1.39,
-          "volumeRatio": 1.47,
-          "high52w": 13.41,
-          "low52w": 9.57,
-          "dimensions": {
-            "industry": {
-              "label": "其他/待分类",
-              "tier": 5
-            },
-            "valuation": {
-              "label": "✅ PE<20 低估",
-              "tier": 1
-            },
-            "capital": {
-              "label": "未单独分析",
-              "tier": 3
-            },
-            "fundamental": {
-              "label": "未深入分析",
-              "tier": 3
-            },
-            "shortTerm": {
-              "label": "非本周主线标的",
-              "tier": 3
-            }
-          }
-        },
-        {
-          "code": "sz002027",
-          "name": "分众传媒",
-          "market": "深圳主板",
-          "marketSubType": "sz_main",
-          "price": 5.64,
-          "changePct": 1.44,
-          "chg60d": 21.03,
-          "pe": 25.6,
-          "pb": 5.57,
-          "totalMv": 81454000000,
-          "turnoverRate": 0.65,
-          "volumeRatio": 0.73,
-          "high52w": 8.08,
-          "low52w": 4.4,
+          "price": 32.1,
+          "changePct": 0.98,
+          "chg60d": 25.24,
+          "pe": 27.03,
+          "pb": 3.23,
+          "totalMv": 18320000000,
+          "turnoverRate": 1.7,
+          "volumeRatio": 0.79,
+          "high52w": 32.94,
+          "low52w": 14.04,
           "dimensions": {
             "industry": {
               "label": "其他/待分类",
@@ -1533,66 +2445,28 @@
           }
         },
         {
-          "code": "sz000999",
-          "name": "华润三九",
+          "code": "sz002520",
+          "name": "日发精机",
           "market": "深圳主板",
           "marketSubType": "sz_main",
-          "price": 27.54,
-          "changePct": 1.66,
-          "chg60d": 17.57,
-          "pe": 14.21,
-          "pb": 2.03,
-          "totalMv": 45833000000,
-          "turnoverRate": 0.56,
-          "volumeRatio": 0.44,
-          "high52w": 29.49,
-          "low52w": 21.19,
+          "price": 7.55,
+          "changePct": 6.64,
+          "chg60d": 21.19,
+          "pe": 47.97,
+          "pb": 15.68,
+          "totalMv": 5664000000,
+          "turnoverRate": 12.52,
+          "volumeRatio": 1.3,
+          "high52w": 8.22,
+          "low52w": 4.8,
           "dimensions": {
             "industry": {
               "label": "其他/待分类",
               "tier": 5
             },
             "valuation": {
-              "label": "✅ PE<20 低估",
-              "tier": 1
-            },
-            "capital": {
-              "label": "未单独分析",
+              "label": "⚠️ PE 35-60 偏高",
               "tier": 3
-            },
-            "fundamental": {
-              "label": "未深入分析",
-              "tier": 3
-            },
-            "shortTerm": {
-              "label": "非本周主线标的",
-              "tier": 3
-            }
-          }
-        },
-        {
-          "code": "sz001979",
-          "name": "招商蛇口",
-          "market": "深圳主板",
-          "marketSubType": "sz_main",
-          "price": 7.79,
-          "changePct": 1.04,
-          "chg60d": 16.79,
-          "pe": -80.78,
-          "pb": 0.72,
-          "totalMv": 70235000000,
-          "turnoverRate": 0.48,
-          "volumeRatio": 1.17,
-          "high52w": 11.05,
-          "low52w": 6.17,
-          "dimensions": {
-            "industry": {
-              "label": "其他/待分类",
-              "tier": 5
-            },
-            "valuation": {
-              "label": "⚠️ 亏损不可估值",
-              "tier": 5
             },
             "capital": {
               "label": "未单独分析",
@@ -1613,15 +2487,15 @@
           "name": "森麒麟",
           "market": "深圳主板",
           "marketSubType": "sz_main",
-          "price": 14.88,
-          "changePct": 0.54,
-          "chg60d": 15.62,
-          "pe": 24.33,
-          "pb": 1.13,
-          "totalMv": 15419999999.999998,
-          "turnoverRate": 2.11,
-          "volumeRatio": 0.76,
-          "high52w": 22.64,
+          "price": 15.22,
+          "changePct": 2.28,
+          "chg60d": 17.98,
+          "pe": 24.88,
+          "pb": 1.16,
+          "totalMv": 15772000000,
+          "turnoverRate": 2,
+          "volumeRatio": 0.78,
+          "high52w": 22.33,
           "low52w": 11.65,
           "dimensions": {
             "industry": {
@@ -1647,20 +2521,20 @@
           }
         },
         {
-          "code": "sz000683",
-          "name": "博源化工",
+          "code": "sz002315",
+          "name": "焦点科技",
           "market": "深圳主板",
           "marketSubType": "sz_main",
-          "price": 6.56,
-          "changePct": 2.18,
-          "chg60d": 14.49,
-          "pe": 24.05,
-          "pb": 1.93,
-          "totalMv": 24382000000,
-          "turnoverRate": 1.4,
-          "volumeRatio": 1.17,
-          "high52w": 9.7,
-          "low52w": 5.18,
+          "price": 28.31,
+          "changePct": 4.08,
+          "chg60d": 17.57,
+          "pe": 22.72,
+          "pb": 4.13,
+          "totalMv": 11703000000,
+          "turnoverRate": 3.24,
+          "volumeRatio": 1.56,
+          "high52w": 47.79,
+          "low52w": 21.54,
           "dimensions": {
             "industry": {
               "label": "其他/待分类",
@@ -1685,18 +2559,208 @@
           }
         },
         {
+          "code": "sz002687",
+          "name": "乔治白",
+          "market": "深圳主板",
+          "marketSubType": "sz_main",
+          "price": 7.4,
+          "changePct": 2.78,
+          "chg60d": 16.35,
+          "pe": 50.03,
+          "pb": 2.45,
+          "totalMv": 3735000000,
+          "turnoverRate": 5.13,
+          "volumeRatio": 0.99,
+          "high52w": 7.54,
+          "low52w": 4,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "⚠️ PE 35-60 偏高",
+              "tier": 3
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
+          "code": "sz001282",
+          "name": "三联锻造",
+          "market": "深圳主板",
+          "marketSubType": "sz_main",
+          "price": 17.86,
+          "changePct": 3.54,
+          "chg60d": 15.08,
+          "pe": 49.53,
+          "pb": 2.39,
+          "totalMv": 3968000000,
+          "turnoverRate": 3.72,
+          "volumeRatio": 0.9,
+          "high52w": 26.11,
+          "low52w": 13.46,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "⚠️ PE 35-60 偏高",
+              "tier": 3
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
+          "code": "sz001308",
+          "name": "康冠科技",
+          "market": "深圳主板",
+          "marketSubType": "sz_main",
+          "price": 20.43,
+          "changePct": 3.34,
+          "chg60d": 12.94,
+          "pe": 28.1,
+          "pb": 1.85,
+          "totalMv": 14385000000,
+          "turnoverRate": 1.09,
+          "volumeRatio": 1.23,
+          "high52w": 25,
+          "low52w": 16.22,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "✅ PE 20-35 合理",
+              "tier": 2
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
+          "code": "sz000837",
+          "name": "秦川机床",
+          "market": "深圳主板",
+          "marketSubType": "sz_main",
+          "price": 10.88,
+          "changePct": 4.51,
+          "chg60d": 12.82,
+          "pe": 149.06,
+          "pb": 2.24,
+          "totalMv": 11132000000,
+          "turnoverRate": 3.96,
+          "volumeRatio": 1.23,
+          "high52w": 13.66,
+          "low52w": 8.11,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "🔴 PE 60-150 贵",
+              "tier": 4
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
+          "code": "sz002432",
+          "name": "九安医疗",
+          "market": "深圳主板",
+          "marketSubType": "sz_main",
+          "price": 69.85,
+          "changePct": 10,
+          "chg60d": 12.44,
+          "pe": 5.54,
+          "pb": 1.28,
+          "totalMv": 32568000000,
+          "turnoverRate": 13.67,
+          "volumeRatio": 1.25,
+          "high52w": 93.46,
+          "low52w": 38.49,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "✅ PE<20 低估",
+              "tier": 1
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
           "code": "sz000719",
           "name": "中原传媒",
           "market": "深圳主板",
           "marketSubType": "sz_main",
-          "price": 13.72,
-          "changePct": 2.16,
-          "chg60d": 13.95,
-          "pe": 10.34,
+          "price": 13.74,
+          "changePct": 0.15,
+          "chg60d": 12.25,
+          "pe": 10.36,
           "pb": 1.14,
-          "totalMv": 14038000000,
+          "totalMv": 14059000000,
           "turnoverRate": 1.1,
-          "volumeRatio": 0.86,
+          "volumeRatio": 0.91,
           "high52w": 14.59,
           "low52w": 10.36,
           "dimensions": {
@@ -1723,217 +2787,27 @@
           }
         },
         {
-          "code": "sz002911",
-          "name": "佛燃能源",
+          "code": "sz002009",
+          "name": "天奇股份",
           "market": "深圳主板",
           "marketSubType": "sz_main",
-          "price": 12.66,
-          "changePct": 1.28,
-          "chg60d": 13.24,
-          "pe": 15.41,
-          "pb": 4.02,
-          "totalMv": 16435000000,
-          "turnoverRate": 0.32,
-          "volumeRatio": 0.53,
-          "high52w": 17.53,
-          "low52w": 9.33,
+          "price": 17.4,
+          "changePct": 2.96,
+          "chg60d": 11.68,
+          "pe": 160.59,
+          "pb": 3.4,
+          "totalMv": 6998999999.999999,
+          "turnoverRate": 11.19,
+          "volumeRatio": 0.84,
+          "high52w": 37.95,
+          "low52w": 13.02,
           "dimensions": {
             "industry": {
               "label": "其他/待分类",
               "tier": 5
             },
             "valuation": {
-              "label": "✅ PE<20 低估",
-              "tier": 1
-            },
-            "capital": {
-              "label": "未单独分析",
-              "tier": 3
-            },
-            "fundamental": {
-              "label": "未深入分析",
-              "tier": 3
-            },
-            "shortTerm": {
-              "label": "非本周主线标的",
-              "tier": 3
-            }
-          }
-        },
-        {
-          "code": "sz002139",
-          "name": "拓邦股份",
-          "market": "深圳主板",
-          "marketSubType": "sz_main",
-          "price": 10.83,
-          "changePct": 7.44,
-          "chg60d": 11.88,
-          "pe": 94.89,
-          "pb": 1.92,
-          "totalMv": 13435000000,
-          "turnoverRate": 8.73,
-          "volumeRatio": 4.49,
-          "high52w": 14.58,
-          "low52w": 8.57,
-          "dimensions": {
-            "industry": {
-              "label": "其他/待分类",
-              "tier": 5
-            },
-            "valuation": {
-              "label": "🔴 PE 60-150 贵",
-              "tier": 4
-            },
-            "capital": {
-              "label": "未单独分析",
-              "tier": 3
-            },
-            "fundamental": {
-              "label": "未深入分析",
-              "tier": 3
-            },
-            "shortTerm": {
-              "label": "非本周主线标的",
-              "tier": 3
-            }
-          }
-        },
-        {
-          "code": "sz002570",
-          "name": "贝因美",
-          "market": "深圳主板",
-          "marketSubType": "sz_main",
-          "price": 4.91,
-          "changePct": 3.37,
-          "chg60d": 11.85,
-          "pe": 52.35,
-          "pb": 3.21,
-          "totalMv": 5303000000,
-          "turnoverRate": 4.77,
-          "volumeRatio": 0.51,
-          "high52w": 6.57,
-          "low52w": 3.8,
-          "dimensions": {
-            "industry": {
-              "label": "其他/待分类",
-              "tier": 5
-            },
-            "valuation": {
-              "label": "⚠️ PE 35-60 偏高",
-              "tier": 3
-            },
-            "capital": {
-              "label": "未单独分析",
-              "tier": 3
-            },
-            "fundamental": {
-              "label": "未深入分析",
-              "tier": 3
-            },
-            "shortTerm": {
-              "label": "非本周主线标的",
-              "tier": 3
-            }
-          }
-        },
-        {
-          "code": "sz000598",
-          "name": "兴蓉环境",
-          "market": "深圳主板",
-          "marketSubType": "sz_main",
-          "price": 7.72,
-          "changePct": 1.58,
-          "chg60d": 10.29,
-          "pe": 11.26,
-          "pb": 1.11,
-          "totalMv": 23035000000,
-          "turnoverRate": 0.73,
-          "volumeRatio": 0.8,
-          "high52w": 7.77,
-          "low52w": 5.97,
-          "dimensions": {
-            "industry": {
-              "label": "其他/待分类",
-              "tier": 5
-            },
-            "valuation": {
-              "label": "✅ PE<20 低估",
-              "tier": 1
-            },
-            "capital": {
-              "label": "未单独分析",
-              "tier": 3
-            },
-            "fundamental": {
-              "label": "未深入分析",
-              "tier": 3
-            },
-            "shortTerm": {
-              "label": "非本周主线标的",
-              "tier": 3
-            }
-          }
-        },
-        {
-          "code": "sz002415",
-          "name": "海康威视",
-          "market": "深圳主板",
-          "marketSubType": "sz_main",
-          "price": 35.75,
-          "changePct": 0.65,
-          "chg60d": 10.17,
-          "pe": 18.42,
-          "pb": 3.89,
-          "totalMv": 327644000000,
-          "turnoverRate": 0.32,
-          "volumeRatio": 0.69,
-          "high52w": 38.63,
-          "low52w": 27.65,
-          "dimensions": {
-            "industry": {
-              "label": "其他/待分类",
-              "tier": 5
-            },
-            "valuation": {
-              "label": "✅ PE<20 低估",
-              "tier": 1
-            },
-            "capital": {
-              "label": "未单独分析",
-              "tier": 3
-            },
-            "fundamental": {
-              "label": "未深入分析",
-              "tier": 3
-            },
-            "shortTerm": {
-              "label": "非本周主线标的",
-              "tier": 3
-            }
-          }
-        },
-        {
-          "code": "sz000818",
-          "name": "航锦科技",
-          "market": "深圳主板",
-          "marketSubType": "sz_main",
-          "price": 12.67,
-          "changePct": 6.03,
-          "chg60d": 9.51,
-          "pe": -79.53,
-          "pb": 3.79,
-          "totalMv": 8362000000,
-          "turnoverRate": 18.89,
-          "volumeRatio": 2.1,
-          "high52w": 25.9,
-          "low52w": 8.21,
-          "dimensions": {
-            "industry": {
-              "label": "其他/待分类",
-              "tier": 5
-            },
-            "valuation": {
-              "label": "⚠️ 亏损不可估值",
+              "label": "🔴 PE>150 极贵",
               "tier": 5
             },
             "capital": {
@@ -1951,20 +2825,20 @@
           }
         },
         {
-          "code": "sz001206",
-          "name": "依依股份",
+          "code": "sz002249",
+          "name": "大洋电机",
           "market": "深圳主板",
           "marketSubType": "sz_main",
-          "price": 17.5,
-          "changePct": 0.92,
-          "chg60d": 8.82,
-          "pe": 32.81,
-          "pb": 1.82,
-          "totalMv": 3229000000,
-          "turnoverRate": 2.71,
-          "volumeRatio": 0.56,
-          "high52w": 31.02,
-          "low52w": 13.38,
+          "price": 6.86,
+          "changePct": 0.44,
+          "chg60d": 9.2,
+          "pe": 23.29,
+          "pb": 1.78,
+          "totalMv": 16947000000,
+          "turnoverRate": 5.85,
+          "volumeRatio": 0.86,
+          "high52w": 11.88,
+          "low52w": 5.85,
           "dimensions": {
             "industry": {
               "label": "其他/待分类",
@@ -1989,210 +2863,20 @@
           }
         },
         {
-          "code": "sz002609",
-          "name": "捷顺科技",
+          "code": "sz002588",
+          "name": "史丹利",
           "market": "深圳主板",
           "marketSubType": "sz_main",
-          "price": 8.2,
-          "changePct": 10.07,
-          "chg60d": 7.47,
-          "pe": 93.6,
-          "pb": 2.2,
-          "totalMv": 5276000000,
-          "turnoverRate": 7.03,
-          "volumeRatio": 7.05,
-          "high52w": 12.21,
-          "low52w": 6.53,
-          "dimensions": {
-            "industry": {
-              "label": "其他/待分类",
-              "tier": 5
-            },
-            "valuation": {
-              "label": "🔴 PE 60-150 贵",
-              "tier": 4
-            },
-            "capital": {
-              "label": "未单独分析",
-              "tier": 3
-            },
-            "fundamental": {
-              "label": "未深入分析",
-              "tier": 3
-            },
-            "shortTerm": {
-              "label": "非本周主线标的",
-              "tier": 3
-            }
-          }
-        },
-        {
-          "code": "sz002248",
-          "name": "华东数控",
-          "market": "深圳主板",
-          "marketSubType": "sz_main",
-          "price": 10.37,
-          "changePct": 9.97,
-          "chg60d": 6.8,
-          "pe": 119.7,
-          "pb": 25.85,
-          "totalMv": 3189000000,
-          "turnoverRate": 17.61,
-          "volumeRatio": 1.17,
-          "high52w": 15.58,
-          "low52w": 7.39,
-          "dimensions": {
-            "industry": {
-              "label": "其他/待分类",
-              "tier": 5
-            },
-            "valuation": {
-              "label": "🔴 PE 60-150 贵",
-              "tier": 4
-            },
-            "capital": {
-              "label": "未单独分析",
-              "tier": 3
-            },
-            "fundamental": {
-              "label": "未深入分析",
-              "tier": 3
-            },
-            "shortTerm": {
-              "label": "非本周主线标的",
-              "tier": 3
-            }
-          }
-        },
-        {
-          "code": "sz000088",
-          "name": "盐田港",
-          "market": "深圳主板",
-          "marketSubType": "sz_main",
-          "price": 4.84,
-          "changePct": 0.83,
-          "chg60d": 6.37,
-          "pe": 16.46,
-          "pb": 1.36,
-          "totalMv": 25165000000,
-          "turnoverRate": 1.61,
-          "volumeRatio": 0.69,
-          "high52w": 4.89,
-          "low52w": 3.98,
-          "dimensions": {
-            "industry": {
-              "label": "其他/待分类",
-              "tier": 5
-            },
-            "valuation": {
-              "label": "✅ PE<20 低估",
-              "tier": 1
-            },
-            "capital": {
-              "label": "未单独分析",
-              "tier": 3
-            },
-            "fundamental": {
-              "label": "未深入分析",
-              "tier": 3
-            },
-            "shortTerm": {
-              "label": "非本周主线标的",
-              "tier": 3
-            }
-          }
-        },
-        {
-          "code": "sz002077",
-          "name": "大港股份",
-          "market": "深圳主板",
-          "marketSubType": "sz_main",
-          "price": 14.63,
-          "changePct": 2.88,
-          "chg60d": 5.86,
-          "pe": 141.93,
-          "pb": 2.49,
-          "totalMv": 8490000000.000001,
-          "turnoverRate": 13.46,
-          "volumeRatio": 1.35,
-          "high52w": 20.39,
-          "low52w": 10.64,
-          "dimensions": {
-            "industry": {
-              "label": "其他/待分类",
-              "tier": 5
-            },
-            "valuation": {
-              "label": "🔴 PE 60-150 贵",
-              "tier": 4
-            },
-            "capital": {
-              "label": "未单独分析",
-              "tier": 3
-            },
-            "fundamental": {
-              "label": "未深入分析",
-              "tier": 3
-            },
-            "shortTerm": {
-              "label": "非本周主线标的",
-              "tier": 3
-            }
-          }
-        },
-        {
-          "code": "sz002483",
-          "name": "润邦股份",
-          "market": "深圳主板",
-          "marketSubType": "sz_main",
-          "price": 6.37,
-          "changePct": 3.24,
-          "chg60d": 5.81,
-          "pe": 19.47,
-          "pb": 1.24,
-          "totalMv": 5647000000,
-          "turnoverRate": 1.99,
-          "volumeRatio": 1.11,
-          "high52w": 8.17,
-          "low52w": 4.74,
-          "dimensions": {
-            "industry": {
-              "label": "其他/待分类",
-              "tier": 5
-            },
-            "valuation": {
-              "label": "✅ PE<20 低估",
-              "tier": 1
-            },
-            "capital": {
-              "label": "未单独分析",
-              "tier": 3
-            },
-            "fundamental": {
-              "label": "未深入分析",
-              "tier": 3
-            },
-            "shortTerm": {
-              "label": "非本周主线标的",
-              "tier": 3
-            }
-          }
-        },
-        {
-          "code": "sz002432",
-          "name": "九安医疗",
-          "market": "深圳主板",
-          "marketSubType": "sz_main",
-          "price": 63.5,
-          "changePct": 4.96,
-          "chg60d": 5.12,
-          "pe": 5.03,
-          "pb": 1.16,
-          "totalMv": 29607000000,
-          "turnoverRate": 13.83,
-          "volumeRatio": 1.44,
-          "high52w": 93.46,
-          "low52w": 38.49,
+          "price": 8.25,
+          "changePct": 1.1,
+          "chg60d": 7.42,
+          "pe": 10.95,
+          "pb": 1.2,
+          "totalMv": 9503000000,
+          "turnoverRate": 0.95,
+          "volumeRatio": 0.77,
+          "high52w": 11.95,
+          "low52w": 6.74,
           "dimensions": {
             "industry": {
               "label": "其他/待分类",
@@ -2221,14 +2905,14 @@
           "name": "洋河股份",
           "market": "深圳主板",
           "marketSubType": "sz_main",
-          "price": 39.85,
-          "changePct": 1.19,
-          "chg60d": 5.01,
-          "pe": 970.45,
-          "pb": 1.29,
-          "totalMv": 60032000000.00001,
-          "turnoverRate": 0.55,
-          "volumeRatio": 0.56,
+          "price": 40.05,
+          "changePct": 0.5,
+          "chg60d": 5.23,
+          "pe": 975.32,
+          "pb": 1.3,
+          "totalMv": 60333000000.00001,
+          "turnoverRate": 0.46,
+          "volumeRatio": 0.53,
           "high52w": 63.23,
           "low52w": 33.66,
           "dimensions": {
@@ -2255,28 +2939,28 @@
           }
         },
         {
-          "code": "sz002159",
-          "name": "三特索道",
+          "code": "sz002675",
+          "name": "东诚药业",
           "market": "深圳主板",
           "marketSubType": "sz_main",
-          "price": 13.82,
-          "changePct": 4.38,
-          "chg60d": 4.94,
-          "pe": 19.02,
-          "pb": 1.6,
-          "totalMv": 2450000000,
-          "turnoverRate": 5.92,
-          "volumeRatio": 1.42,
-          "high52w": 21.34,
-          "low52w": 11.71,
+          "price": 12.88,
+          "changePct": 0.78,
+          "chg60d": 3.29,
+          "pe": 50.55,
+          "pb": 2.39,
+          "totalMv": 10621000000,
+          "turnoverRate": 0.72,
+          "volumeRatio": 1.11,
+          "high52w": 15.4,
+          "low52w": 11.24,
           "dimensions": {
             "industry": {
               "label": "其他/待分类",
               "tier": 5
             },
             "valuation": {
-              "label": "✅ PE<20 低估",
-              "tier": 1
+              "label": "⚠️ PE 35-60 偏高",
+              "tier": 3
             },
             "capital": {
               "label": "未单独分析",
@@ -2293,58 +2977,20 @@
           }
         },
         {
-          "code": "sz002039",
-          "name": "黔源电力",
+          "code": "sz002441",
+          "name": "众业达",
           "market": "深圳主板",
           "marketSubType": "sz_main",
-          "price": 20.15,
-          "changePct": 1,
-          "chg60d": 4.13,
-          "pe": 16.71,
-          "pb": 1.85,
-          "totalMv": 8615000000,
-          "turnoverRate": 0.75,
-          "volumeRatio": 0.71,
-          "high52w": 23.19,
-          "low52w": 16.51,
-          "dimensions": {
-            "industry": {
-              "label": "其他/待分类",
-              "tier": 5
-            },
-            "valuation": {
-              "label": "✅ PE<20 低估",
-              "tier": 1
-            },
-            "capital": {
-              "label": "未单独分析",
-              "tier": 3
-            },
-            "fundamental": {
-              "label": "未深入分析",
-              "tier": 3
-            },
-            "shortTerm": {
-              "label": "非本周主线标的",
-              "tier": 3
-            }
-          }
-        },
-        {
-          "code": "sz002683",
-          "name": "广东宏大",
-          "market": "深圳主板",
-          "marketSubType": "sz_main",
-          "price": 28.38,
-          "changePct": 1.21,
-          "chg60d": 3.2,
-          "pe": 21.59,
-          "pb": 3.06,
-          "totalMv": 21566000000,
-          "turnoverRate": 1.18,
-          "volumeRatio": 1.34,
-          "high52w": 54.36,
-          "low52w": 24.37,
+          "price": 8.36,
+          "changePct": 1.33,
+          "chg60d": 3.08,
+          "pe": 20.67,
+          "pb": 1.04,
+          "totalMv": 4552000000,
+          "turnoverRate": 1.01,
+          "volumeRatio": 0.88,
+          "high52w": 11.13,
+          "low52w": 7.13,
           "dimensions": {
             "industry": {
               "label": "其他/待分类",
@@ -2369,28 +3015,28 @@
           }
         },
         {
-          "code": "sz002533",
-          "name": "金杯电工",
+          "code": "sz000795",
+          "name": "英洛华",
           "market": "深圳主板",
           "marketSubType": "sz_main",
-          "price": 11.1,
-          "changePct": 1.37,
-          "chg60d": 2.02,
-          "pe": 13.01,
-          "pb": 1.75,
-          "totalMv": 8147000000,
-          "turnoverRate": 1.18,
-          "volumeRatio": 0.57,
-          "high52w": 16.15,
-          "low52w": 9.78,
+          "price": 8.34,
+          "changePct": 3.6,
+          "chg60d": 2.66,
+          "pe": 36.94,
+          "pb": 3.49,
+          "totalMv": 9310000000,
+          "turnoverRate": 1.21,
+          "volumeRatio": 1.67,
+          "high52w": 11.04,
+          "low52w": 7.16,
           "dimensions": {
             "industry": {
               "label": "其他/待分类",
               "tier": 5
             },
             "valuation": {
-              "label": "✅ PE<20 低估",
-              "tier": 1
+              "label": "⚠️ PE 35-60 偏高",
+              "tier": 3
             },
             "capital": {
               "label": "未单独分析",
@@ -2407,28 +3053,28 @@
           }
         },
         {
-          "code": "sz002034",
-          "name": "旺能环境",
+          "code": "sz002010",
+          "name": "传化智联",
           "market": "深圳主板",
           "marketSubType": "sz_main",
-          "price": 14.49,
-          "changePct": 2.26,
-          "chg60d": 1.54,
-          "pe": 9.16,
-          "pb": 0.82,
-          "totalMv": 7487000000,
-          "turnoverRate": 1.47,
-          "volumeRatio": 1.71,
-          "high52w": 23.8,
-          "low52w": 13.01,
+          "price": 4.65,
+          "changePct": 1.53,
+          "chg60d": 2.42,
+          "pe": 24.37,
+          "pb": 0.71,
+          "totalMv": 12853000000,
+          "turnoverRate": 1.27,
+          "volumeRatio": 0.48,
+          "high52w": 7.29,
+          "low52w": 3.93,
           "dimensions": {
             "industry": {
               "label": "其他/待分类",
               "tier": 5
             },
             "valuation": {
-              "label": "✅ PE<20 低估",
-              "tier": 1
+              "label": "✅ PE 20-35 合理",
+              "tier": 2
             },
             "capital": {
               "label": "未单独分析",
@@ -2445,28 +3091,28 @@
           }
         },
         {
-          "code": "sz002833",
-          "name": "弘亚数控",
+          "code": "sz002434",
+          "name": "万里扬",
           "market": "深圳主板",
           "marketSubType": "sz_main",
-          "price": 18.04,
-          "changePct": 0.22,
-          "chg60d": 1.23,
-          "pe": 17.46,
-          "pb": 2.59,
-          "totalMv": 7740000000.000001,
-          "turnoverRate": 0.57,
-          "volumeRatio": 0.3,
-          "high52w": 21.62,
-          "low52w": 14.72,
+          "price": 6.04,
+          "changePct": 4.86,
+          "chg60d": 2.03,
+          "pe": -81.23,
+          "pb": 1.37,
+          "totalMv": 7928000000,
+          "turnoverRate": 1.84,
+          "volumeRatio": 1.24,
+          "high52w": 11.26,
+          "low52w": 4.99,
           "dimensions": {
             "industry": {
               "label": "其他/待分类",
               "tier": 5
             },
             "valuation": {
-              "label": "✅ PE<20 低估",
-              "tier": 1
+              "label": "⚠️ 亏损不可估值",
+              "tier": 5
             },
             "capital": {
               "label": "未单独分析",
@@ -2487,14 +3133,14 @@
           "name": "中钢国际",
           "market": "深圳主板",
           "marketSubType": "sz_main",
-          "price": 5.45,
-          "changePct": 0.74,
-          "chg60d": 0.55,
-          "pe": 15.8,
-          "pb": 0.9,
-          "totalMv": 7819000000,
+          "price": 5.51,
+          "changePct": 1.1,
+          "chg60d": 1.85,
+          "pe": 15.97,
+          "pb": 0.91,
+          "totalMv": 7905000000,
           "turnoverRate": 0.72,
-          "volumeRatio": 0.58,
+          "volumeRatio": 0.67,
           "high52w": 7.27,
           "low52w": 4.76,
           "dimensions": {
@@ -2521,28 +3167,142 @@
           }
         },
         {
-          "code": "sz002186",
-          "name": "全聚德",
+          "code": "sz002318",
+          "name": "久立特材",
           "market": "深圳主板",
           "marketSubType": "sz_main",
-          "price": 9.29,
-          "changePct": 2.65,
-          "chg60d": 0.54,
-          "pe": 273.71,
-          "pb": 3.26,
-          "totalMv": 2851000000,
-          "turnoverRate": 2.48,
-          "volumeRatio": 0.57,
-          "high52w": 12.78,
-          "low52w": 7.7,
+          "price": 18.52,
+          "changePct": 1.31,
+          "chg60d": 1.42,
+          "pe": 25.81,
+          "pb": 2.3,
+          "totalMv": 18097000000,
+          "turnoverRate": 0.91,
+          "volumeRatio": 1.35,
+          "high52w": 35.14,
+          "low52w": 15.66,
           "dimensions": {
             "industry": {
               "label": "其他/待分类",
               "tier": 5
             },
             "valuation": {
-              "label": "🔴 PE>150 极贵",
+              "label": "✅ PE 20-35 合理",
+              "tier": 2
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
+          "code": "sz000856",
+          "name": "冀东装备",
+          "market": "深圳主板",
+          "marketSubType": "sz_main",
+          "price": 8.73,
+          "changePct": 3.56,
+          "chg60d": 1.04,
+          "pe": 79.86,
+          "pb": 4.69,
+          "totalMv": 1982000000,
+          "turnoverRate": 1.87,
+          "volumeRatio": 1.3,
+          "high52w": 12.67,
+          "low52w": 6.4,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
               "tier": 5
+            },
+            "valuation": {
+              "label": "🔴 PE 60-150 贵",
+              "tier": 4
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
+          "code": "sz002050",
+          "name": "三花智控",
+          "market": "深圳主板",
+          "marketSubType": "sz_main",
+          "price": 35.43,
+          "changePct": 3.72,
+          "chg60d": 0.68,
+          "pe": 38.34,
+          "pb": 4.55,
+          "totalMv": 149067000000,
+          "turnoverRate": 1.77,
+          "volumeRatio": 0.83,
+          "high52w": 60.37,
+          "low52w": 30.12,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "⚠️ PE 35-60 偏高",
+              "tier": 3
+            },
+            "capital": {
+              "label": "未单独分析",
+              "tier": 3
+            },
+            "fundamental": {
+              "label": "未深入分析",
+              "tier": 3
+            },
+            "shortTerm": {
+              "label": "非本周主线标的",
+              "tier": 3
+            }
+          }
+        },
+        {
+          "code": "sz000726",
+          "name": "鲁泰A",
+          "market": "深圳主板",
+          "marketSubType": "sz_main",
+          "price": 6.14,
+          "changePct": 1.15,
+          "chg60d": 0.66,
+          "pe": 10.48,
+          "pb": 0.51,
+          "totalMv": 5020000000,
+          "turnoverRate": 1.11,
+          "volumeRatio": 0.79,
+          "high52w": 7.78,
+          "low52w": 5.24,
+          "dimensions": {
+            "industry": {
+              "label": "其他/待分类",
+              "tier": 5
+            },
+            "valuation": {
+              "label": "✅ PE<20 低估",
+              "tier": 1
             },
             "capital": {
               "label": "未单独分析",
@@ -2563,14 +3323,14 @@
           "name": "城发环境",
           "market": "深圳主板",
           "marketSubType": "sz_main",
-          "price": 11.7,
-          "changePct": 1.04,
-          "chg60d": 0.52,
-          "pe": 6.45,
+          "price": 11.79,
+          "changePct": 0.77,
+          "chg60d": 0.43,
+          "pe": 6.5,
           "pb": 0.75,
-          "totalMv": 7512000000,
-          "turnoverRate": 0.46,
-          "volumeRatio": 0.93,
+          "totalMv": 7570000000,
+          "turnoverRate": 0.43,
+          "volumeRatio": 0.85,
           "high52w": 14.29,
           "low52w": 10.77,
           "dimensions": {
@@ -2597,66 +3357,28 @@
           }
         },
         {
-          "code": "sz000848",
-          "name": "承德露露",
+          "code": "sz001311",
+          "name": "多利科技",
           "market": "深圳主板",
           "marketSubType": "sz_main",
-          "price": 8.13,
-          "changePct": 2.26,
-          "chg60d": 0.25,
-          "pe": 13.38,
-          "pb": 2.5,
-          "totalMv": 8263000000,
-          "turnoverRate": 1.38,
-          "volumeRatio": 0.67,
-          "high52w": 9.38,
-          "low52w": 7.1,
+          "price": 16.7,
+          "changePct": 10.01,
+          "chg60d": 0.06,
+          "pe": 22.04,
+          "pb": 1.38,
+          "totalMv": 6741000000,
+          "turnoverRate": 6.11,
+          "volumeRatio": 2.24,
+          "high52w": 36.13,
+          "low52w": 12.5,
           "dimensions": {
             "industry": {
               "label": "其他/待分类",
               "tier": 5
             },
             "valuation": {
-              "label": "✅ PE<20 低估",
-              "tier": 1
-            },
-            "capital": {
-              "label": "未单独分析",
-              "tier": 3
-            },
-            "fundamental": {
-              "label": "未深入分析",
-              "tier": 3
-            },
-            "shortTerm": {
-              "label": "非本周主线标的",
-              "tier": 3
-            }
-          }
-        },
-        {
-          "code": "sz002541",
-          "name": "鸿路钢构",
-          "market": "深圳主板",
-          "marketSubType": "sz_main",
-          "price": 18.4,
-          "changePct": 2.05,
-          "chg60d": 0.05,
-          "pe": 16.72,
-          "pb": 1.2,
-          "totalMv": 13897999999.999998,
-          "turnoverRate": 0.81,
-          "volumeRatio": 0.77,
-          "high52w": 24.97,
-          "low52w": 15.48,
-          "dimensions": {
-            "industry": {
-              "label": "其他/待分类",
-              "tier": 5
-            },
-            "valuation": {
-              "label": "✅ PE<20 低估",
-              "tier": 1
+              "label": "✅ PE 20-35 合理",
+              "tier": 2
             },
             "capital": {
               "label": "未单独分析",
@@ -2673,1129 +3395,1433 @@
           }
         }
       ],
-      "count": 43
+      "count": 33
     }
   },
   "stocks": [
     {
-      "code": "sz300215",
-      "name": "电科院",
+      "code": "sz300320",
+      "name": "海达股份",
       "market": "创业板",
       "marketSubType": "sz_cyb",
-      "price": 6.31,
-      "changePct": 7.5,
-      "chg60d": 0.86,
-      "pe": 81.64,
-      "pb": 2.35,
-      "totalMv": 4727000000,
-      "turnoverRate": 7.75,
-      "volumeRatio": 1.31,
-      "high52w": 11.31,
-      "low52w": 4.48
+      "price": 8.48,
+      "changePct": 5.87,
+      "chg60d": 1.68,
+      "pe": 19.88,
+      "pb": 1.9,
+      "totalMv": 5098000000,
+      "turnoverRate": 3.69,
+      "volumeRatio": 2.27,
+      "high52w": 11.89,
+      "low52w": 6.48
     },
     {
-      "code": "sz301560",
-      "name": "众捷股份",
-      "market": "创业板",
-      "marketSubType": "sz_cyb",
-      "price": 28.2,
-      "changePct": 3.18,
-      "chg60d": 21.76,
-      "pe": 166.1,
-      "pb": 3.54,
-      "totalMv": 3429000000,
-      "turnoverRate": 14.59,
-      "volumeRatio": 3.43,
-      "high52w": 49.92,
-      "low52w": 19.6
-    },
-    {
-      "code": "sz000888",
-      "name": "峨眉山A",
+      "code": "sz000837",
+      "name": "秦川机床",
       "market": "深圳主板",
       "marketSubType": "sz_main",
-      "price": 14.96,
-      "changePct": 10,
-      "chg60d": 62.08,
-      "pe": 39.62,
-      "pb": 2.82,
-      "totalMv": 7883000000,
-      "turnoverRate": 10.57,
-      "volumeRatio": 0.43,
-      "high52w": 16.54,
-      "low52w": 8.5
+      "price": 10.88,
+      "changePct": 4.51,
+      "chg60d": 12.82,
+      "pe": 149.06,
+      "pb": 2.24,
+      "totalMv": 11132000000,
+      "turnoverRate": 3.96,
+      "volumeRatio": 1.23,
+      "high52w": 13.66,
+      "low52w": 8.11
     },
     {
-      "code": "sz301076",
-      "name": "新瀚新材",
+      "code": "sz301363",
+      "name": "美好医疗",
       "market": "创业板",
       "marketSubType": "sz_cyb",
-      "price": 21.09,
-      "changePct": 1.64,
-      "chg60d": 3.28,
-      "pe": 73.45,
-      "pb": 4,
-      "totalMv": 4812000000,
-      "turnoverRate": 10.75,
-      "volumeRatio": 2.91,
-      "high52w": 40.67,
-      "low52w": 16.07
+      "price": 17.3,
+      "changePct": 0.64,
+      "chg60d": 11.4,
+      "pe": 44.63,
+      "pb": 3.68,
+      "totalMv": 13769999999.999998,
+      "turnoverRate": 3.06,
+      "volumeRatio": 0.89,
+      "high52w": 30.74,
+      "low52w": 12.85
     },
     {
-      "code": "sz301513",
-      "name": "尚水智能",
+      "code": "sz300092",
+      "name": "科新机电",
       "market": "创业板",
       "marketSubType": "sz_cyb",
-      "price": 58.4,
-      "changePct": 1.2,
-      "chg60d": 33.21,
-      "pe": 161.98,
-      "pb": 4.55,
-      "totalMv": 5840000000,
-      "turnoverRate": 30.7,
-      "volumeRatio": 1.04,
-      "high52w": 116.31,
-      "low52w": 40.5
+      "price": 11.88,
+      "changePct": 1.37,
+      "chg60d": 4.76,
+      "pe": 64.17,
+      "pb": 1.97,
+      "totalMv": 3254000000,
+      "turnoverRate": 1.53,
+      "volumeRatio": 0.49,
+      "high52w": 20.45,
+      "low52w": 9.56
     },
     {
-      "code": "sz300825",
-      "name": "阿尔特",
+      "code": "sz301062",
+      "name": "上海艾录",
       "market": "创业板",
       "marketSubType": "sz_cyb",
-      "price": 13.51,
-      "changePct": 0.6,
-      "chg60d": 4.24,
-      "pe": -105.68,
-      "pb": 3.21,
-      "totalMv": 6686000000,
-      "turnoverRate": 13.17,
-      "volumeRatio": 1.48,
-      "high52w": 18.2,
-      "low52w": 7.9
-    },
-    {
-      "code": "sz002186",
-      "name": "全聚德",
-      "market": "深圳主板",
-      "marketSubType": "sz_main",
-      "price": 9.29,
-      "changePct": 2.65,
-      "chg60d": 0.54,
-      "pe": 273.71,
-      "pb": 3.26,
-      "totalMv": 2851000000,
-      "turnoverRate": 2.48,
-      "volumeRatio": 0.57,
-      "high52w": 12.78,
-      "low52w": 7.7
-    },
-    {
-      "code": "sz301226",
-      "name": "祥明智能",
-      "market": "创业板",
-      "marketSubType": "sz_cyb",
-      "price": 30.39,
-      "changePct": 1.33,
-      "chg60d": 2.32,
-      "pe": 419.2,
-      "pb": 3.62,
-      "totalMv": 3306000000,
-      "turnoverRate": 4.67,
-      "volumeRatio": 1.88,
-      "high52w": 49.94,
-      "low52w": 21.83
-    },
-    {
-      "code": "sz002483",
-      "name": "润邦股份",
-      "market": "深圳主板",
-      "marketSubType": "sz_main",
-      "price": 6.37,
-      "changePct": 3.24,
-      "chg60d": 5.81,
-      "pe": 19.47,
-      "pb": 1.24,
-      "totalMv": 5647000000,
-      "turnoverRate": 1.99,
-      "volumeRatio": 1.11,
-      "high52w": 8.17,
-      "low52w": 4.74
-    },
-    {
-      "code": "sz002931",
-      "name": "锋龙股份",
-      "market": "深圳主板",
-      "marketSubType": "sz_main",
-      "price": 51.6,
-      "changePct": 1.4,
-      "chg60d": 25.85,
-      "pe": 572.47,
-      "pb": 10.98,
-      "totalMv": 11275000000,
-      "turnoverRate": 13.02,
-      "volumeRatio": 1.2,
-      "high52w": 118.05,
-      "low52w": 21.6
-    },
-    {
-      "code": "sz002724",
-      "name": "海洋王",
-      "market": "深圳主板",
-      "marketSubType": "sz_main",
-      "price": 11.59,
-      "changePct": 9.96,
-      "chg60d": 69.69,
-      "pe": 75.83,
-      "pb": 3.26,
-      "totalMv": 8942000000,
-      "turnoverRate": 10.9,
-      "volumeRatio": 0.67,
-      "high52w": 14.8,
-      "low52w": 4.66
-    },
-    {
-      "code": "sz301215",
-      "name": "中汽股份",
-      "market": "创业板",
-      "marketSubType": "sz_cyb",
-      "price": 5.51,
-      "changePct": 0.73,
-      "chg60d": 5.15,
-      "pe": 27.09,
-      "pb": 2.44,
-      "totalMv": 7295000000,
-      "turnoverRate": 0.63,
-      "volumeRatio": 0.58,
-      "high52w": 7.31,
-      "low52w": 4.7
-    },
-    {
-      "code": "sz300415",
-      "name": "伊之密",
-      "market": "创业板",
-      "marketSubType": "sz_cyb",
-      "price": 19.34,
-      "changePct": 1.36,
-      "chg60d": 2.27,
-      "pe": 14.87,
-      "pb": 2.62,
-      "totalMv": 9062000000,
-      "turnoverRate": 2.97,
-      "volumeRatio": 1.73,
-      "high52w": 28.19,
-      "low52w": 15.56
-    },
-    {
-      "code": "sz002039",
-      "name": "黔源电力",
-      "market": "深圳主板",
-      "marketSubType": "sz_main",
-      "price": 20.15,
-      "changePct": 1,
-      "chg60d": 4.13,
-      "pe": 16.71,
-      "pb": 1.85,
-      "totalMv": 8615000000,
-      "turnoverRate": 0.75,
-      "volumeRatio": 0.71,
-      "high52w": 23.19,
-      "low52w": 16.51
+      "price": 8.13,
+      "changePct": 2.78,
+      "chg60d": 15.48,
+      "pe": -63.49,
+      "pb": 2.61,
+      "totalMv": 3522999999.9999995,
+      "turnoverRate": 3.89,
+      "volumeRatio": 0.88,
+      "high52w": 10.54,
+      "low52w": 4.82
     },
     {
       "code": "sz002017",
       "name": "东信和平",
       "market": "深圳主板",
       "marketSubType": "sz_main",
-      "price": 18.46,
-      "changePct": 10.01,
-      "chg60d": 30.92,
-      "pe": 62.26,
-      "pb": 5.78,
-      "totalMv": 10715000000,
-      "turnoverRate": 15.58,
-      "volumeRatio": 1.05,
+      "price": 19.17,
+      "changePct": 3.85,
+      "chg60d": 34.81,
+      "pe": 64.66,
+      "pb": 6,
+      "totalMv": 11127000000,
+      "turnoverRate": 21.99,
+      "volumeRatio": 1.44,
       "high52w": 29.85,
       "low52w": 10.12
-    },
-    {
-      "code": "sz002304",
-      "name": "洋河股份",
-      "market": "深圳主板",
-      "marketSubType": "sz_main",
-      "price": 39.85,
-      "changePct": 1.19,
-      "chg60d": 5.01,
-      "pe": 970.45,
-      "pb": 1.29,
-      "totalMv": 60032000000.00001,
-      "turnoverRate": 0.55,
-      "volumeRatio": 0.56,
-      "high52w": 63.23,
-      "low52w": 33.66
-    },
-    {
-      "code": "sz000498",
-      "name": "山东路桥",
-      "market": "深圳主板",
-      "marketSubType": "sz_main",
-      "price": 6.03,
-      "changePct": 1.34,
-      "chg60d": 22.71,
-      "pe": 5.02,
-      "pb": 0.53,
-      "totalMv": 9361000000,
-      "turnoverRate": 1.2,
-      "volumeRatio": 0.9,
-      "high52w": 6.81,
-      "low52w": 4.48
-    },
-    {
-      "code": "sz002032",
-      "name": "苏泊尔",
-      "market": "深圳主板",
-      "marketSubType": "sz_main",
-      "price": 58.11,
-      "changePct": 3.79,
-      "chg60d": 45.31,
-      "pe": 23.12,
-      "pb": 8.49,
-      "totalMv": 46324000000,
-      "turnoverRate": 0.69,
-      "volumeRatio": 0.67,
-      "high52w": 60.77,
-      "low52w": 38.03
-    },
-    {
-      "code": "sz300962",
-      "name": "中金辐照",
-      "market": "创业板",
-      "marketSubType": "sz_cyb",
-      "price": 13.17,
-      "changePct": 3.7,
-      "chg60d": 4.61,
-      "pe": 19.53,
-      "pb": 3.01,
-      "totalMv": 3477000000.0000005,
-      "turnoverRate": 2.92,
-      "volumeRatio": 2.68,
-      "high52w": 19.36,
-      "low52w": 11.06
-    },
-    {
-      "code": "sz001979",
-      "name": "招商蛇口",
-      "market": "深圳主板",
-      "marketSubType": "sz_main",
-      "price": 7.79,
-      "changePct": 1.04,
-      "chg60d": 16.79,
-      "pe": -80.78,
-      "pb": 0.72,
-      "totalMv": 70235000000,
-      "turnoverRate": 0.48,
-      "volumeRatio": 1.17,
-      "high52w": 11.05,
-      "low52w": 6.17
-    },
-    {
-      "code": "sz002014",
-      "name": "永新股份",
-      "market": "深圳主板",
-      "marketSubType": "sz_main",
-      "price": 13.32,
-      "changePct": 2.7,
-      "chg60d": 21.31,
-      "pe": 18.5,
-      "pb": 3.32,
-      "totalMv": 8158000000,
-      "turnoverRate": 1.39,
-      "volumeRatio": 1.47,
-      "high52w": 13.41,
-      "low52w": 9.57
-    },
-    {
-      "code": "sz002867",
-      "name": "周大生",
-      "market": "深圳主板",
-      "marketSubType": "sz_main",
-      "price": 13.38,
-      "changePct": 2.76,
-      "chg60d": 33,
-      "pe": 16.64,
-      "pb": 2.32,
-      "totalMv": 14524000000,
-      "turnoverRate": 1.03,
-      "volumeRatio": 0.56,
-      "high52w": 13.67,
-      "low52w": 9.85
-    },
-    {
-      "code": "sz002415",
-      "name": "海康威视",
-      "market": "深圳主板",
-      "marketSubType": "sz_main",
-      "price": 35.75,
-      "changePct": 0.65,
-      "chg60d": 10.17,
-      "pe": 18.42,
-      "pb": 3.89,
-      "totalMv": 327644000000,
-      "turnoverRate": 0.32,
-      "volumeRatio": 0.69,
-      "high52w": 38.63,
-      "low52w": 27.65
-    },
-    {
-      "code": "sz002034",
-      "name": "旺能环境",
-      "market": "深圳主板",
-      "marketSubType": "sz_main",
-      "price": 14.49,
-      "changePct": 2.26,
-      "chg60d": 1.54,
-      "pe": 9.16,
-      "pb": 0.82,
-      "totalMv": 7487000000,
-      "turnoverRate": 1.47,
-      "volumeRatio": 1.71,
-      "high52w": 23.8,
-      "low52w": 13.01
-    },
-    {
-      "code": "sz300960",
-      "name": "通业科技",
-      "market": "创业板",
-      "marketSubType": "sz_cyb",
-      "price": 19.7,
-      "changePct": 8.9,
-      "chg60d": 21.53,
-      "pe": 72.29,
-      "pb": 4.5,
-      "totalMv": 2859000000,
-      "turnoverRate": 6.19,
-      "volumeRatio": 2.66,
-      "high52w": 29.67,
-      "low52w": 13.33
-    },
-    {
-      "code": "sz300406",
-      "name": "九强生物",
-      "market": "创业板",
-      "marketSubType": "sz_cyb",
-      "price": 13.06,
-      "changePct": 1.16,
-      "chg60d": 15.78,
-      "pe": 30.54,
-      "pb": 2.21,
-      "totalMv": 7655000000,
-      "turnoverRate": 0.95,
-      "volumeRatio": 0.88,
-      "high52w": 15.21,
-      "low52w": 10.37
-    },
-    {
-      "code": "sz300470",
-      "name": "中密控股",
-      "market": "创业板",
-      "marketSubType": "sz_cyb",
-      "price": 29.01,
-      "changePct": 1.65,
-      "chg60d": 9.1,
-      "pe": 17.79,
-      "pb": 2.05,
-      "totalMv": 6032000000,
-      "turnoverRate": 3.02,
-      "volumeRatio": 1.98,
-      "high52w": 40,
-      "low52w": 25.18
-    },
-    {
-      "code": "sz002832",
-      "name": "比音勒芬",
-      "market": "深圳主板",
-      "marketSubType": "sz_main",
-      "price": 31.79,
-      "changePct": 0.25,
-      "chg60d": 25.35,
-      "pe": 26.77,
-      "pb": 3.2,
-      "totalMv": 18143000000,
-      "turnoverRate": 1.37,
-      "volumeRatio": 0.61,
-      "high52w": 32.94,
-      "low52w": 14.04
-    },
-    {
-      "code": "sz000598",
-      "name": "兴蓉环境",
-      "market": "深圳主板",
-      "marketSubType": "sz_main",
-      "price": 7.72,
-      "changePct": 1.58,
-      "chg60d": 10.29,
-      "pe": 11.26,
-      "pb": 1.11,
-      "totalMv": 23035000000,
-      "turnoverRate": 0.73,
-      "volumeRatio": 0.8,
-      "high52w": 7.77,
-      "low52w": 5.97
-    },
-    {
-      "code": "sz300531",
-      "name": "优博讯",
-      "market": "创业板",
-      "marketSubType": "sz_cyb",
-      "price": 16.18,
-      "changePct": 1.31,
-      "chg60d": 6.94,
-      "pe": 33.09,
-      "pb": 3.4,
-      "totalMv": 5195000000,
-      "turnoverRate": 3.99,
-      "volumeRatio": 1.38,
-      "high52w": 21.31,
-      "low52w": 12.06
-    },
-    {
-      "code": "sz000683",
-      "name": "博源化工",
-      "market": "深圳主板",
-      "marketSubType": "sz_main",
-      "price": 6.56,
-      "changePct": 2.18,
-      "chg60d": 14.49,
-      "pe": 24.05,
-      "pb": 1.93,
-      "totalMv": 24382000000,
-      "turnoverRate": 1.4,
-      "volumeRatio": 1.17,
-      "high52w": 9.7,
-      "low52w": 5.18
-    },
-    {
-      "code": "sz300759",
-      "name": "康龙化成",
-      "market": "创业板",
-      "marketSubType": "sz_cyb",
-      "price": 47.49,
-      "changePct": 3.69,
-      "chg60d": 8.55,
-      "pe": 49.29,
-      "pb": 5.19,
-      "totalMv": 87253000000,
-      "turnoverRate": 2.24,
-      "volumeRatio": 1.49,
-      "high52w": 53.57,
-      "low52w": 20.81
-    },
-    {
-      "code": "sz002609",
-      "name": "捷顺科技",
-      "market": "深圳主板",
-      "marketSubType": "sz_main",
-      "price": 8.2,
-      "changePct": 10.07,
-      "chg60d": 7.47,
-      "pe": 93.6,
-      "pb": 2.2,
-      "totalMv": 5276000000,
-      "turnoverRate": 7.03,
-      "volumeRatio": 7.05,
-      "high52w": 12.21,
-      "low52w": 6.53
-    },
-    {
-      "code": "sz002139",
-      "name": "拓邦股份",
-      "market": "深圳主板",
-      "marketSubType": "sz_main",
-      "price": 10.83,
-      "changePct": 7.44,
-      "chg60d": 11.88,
-      "pe": 94.89,
-      "pb": 1.92,
-      "totalMv": 13435000000,
-      "turnoverRate": 8.73,
-      "volumeRatio": 4.49,
-      "high52w": 14.58,
-      "low52w": 8.57
-    },
-    {
-      "code": "sz300667",
-      "name": "必创科技",
-      "market": "创业板",
-      "marketSubType": "sz_cyb",
-      "price": 16.48,
-      "changePct": 8.99,
-      "chg60d": 12.03,
-      "pe": -47.89,
-      "pb": 3.18,
-      "totalMv": 3372000000,
-      "turnoverRate": 16.24,
-      "volumeRatio": 4.83,
-      "high52w": 21.68,
-      "low52w": 11.45
-    },
-    {
-      "code": "sz002911",
-      "name": "佛燃能源",
-      "market": "深圳主板",
-      "marketSubType": "sz_main",
-      "price": 12.66,
-      "changePct": 1.28,
-      "chg60d": 13.24,
-      "pe": 15.41,
-      "pb": 4.02,
-      "totalMv": 16435000000,
-      "turnoverRate": 0.32,
-      "volumeRatio": 0.53,
-      "high52w": 17.53,
-      "low52w": 9.33
-    },
-    {
-      "code": "sz300705",
-      "name": "九典制药",
-      "market": "创业板",
-      "marketSubType": "sz_cyb",
-      "price": 11.04,
-      "changePct": 5.85,
-      "chg60d": 4.84,
-      "pe": 18.03,
-      "pb": 2.09,
-      "totalMv": 5523000000,
-      "turnoverRate": 4.46,
-      "volumeRatio": 3.17,
-      "high52w": 15.83,
-      "low52w": 9.01
-    },
-    {
-      "code": "sz002159",
-      "name": "三特索道",
-      "market": "深圳主板",
-      "marketSubType": "sz_main",
-      "price": 13.82,
-      "changePct": 4.38,
-      "chg60d": 4.94,
-      "pe": 19.02,
-      "pb": 1.6,
-      "totalMv": 2450000000,
-      "turnoverRate": 5.92,
-      "volumeRatio": 1.42,
-      "high52w": 21.34,
-      "low52w": 11.71
-    },
-    {
-      "code": "sz300717",
-      "name": "华信新材",
-      "market": "创业板",
-      "marketSubType": "sz_cyb",
-      "price": 19.04,
-      "changePct": 1.71,
-      "chg60d": 7.27,
-      "pe": 38.04,
-      "pb": 2.59,
-      "totalMv": 1957000000,
-      "turnoverRate": 2.01,
-      "volumeRatio": 1.31,
-      "high52w": 25.77,
-      "low52w": 14.28
-    },
-    {
-      "code": "sz300877",
-      "name": "金春股份",
-      "market": "创业板",
-      "marketSubType": "sz_cyb",
-      "price": 28.3,
-      "changePct": 3.85,
-      "chg60d": 4.66,
-      "pe": 102.98,
-      "pb": 2.06,
-      "totalMv": 3396000000,
-      "turnoverRate": 2.91,
-      "volumeRatio": 2.65,
-      "high52w": 34.96,
-      "low52w": 21.42
-    },
-    {
-      "code": "sz300628",
-      "name": "亿联网络",
-      "market": "创业板",
-      "marketSubType": "sz_cyb",
-      "price": 44,
-      "changePct": 1.38,
-      "chg60d": 7.34,
-      "pe": 19.1,
-      "pb": 5.98,
-      "totalMv": 55744000000.00001,
-      "turnoverRate": 1.06,
-      "volumeRatio": 0.57,
-      "high52w": 44.48,
-      "low52w": 29.61
-    },
-    {
-      "code": "sz301608",
-      "name": "博实结",
-      "market": "创业板",
-      "marketSubType": "sz_cyb",
-      "price": 52.01,
-      "changePct": 4.86,
-      "chg60d": 9.37,
-      "pe": 28.08,
-      "pb": 3.04,
-      "totalMv": 6895999999.999999,
-      "turnoverRate": 11.3,
-      "volumeRatio": 3.52,
-      "high52w": 71.1,
-      "low52w": 36.76
-    },
-    {
-      "code": "sz002432",
-      "name": "九安医疗",
-      "market": "深圳主板",
-      "marketSubType": "sz_main",
-      "price": 63.5,
-      "changePct": 4.96,
-      "chg60d": 5.12,
-      "pe": 5.03,
-      "pb": 1.16,
-      "totalMv": 29607000000,
-      "turnoverRate": 13.83,
-      "volumeRatio": 1.44,
-      "high52w": 93.46,
-      "low52w": 38.49
-    },
-    {
-      "code": "sz300358",
-      "name": "楚天科技",
-      "market": "创业板",
-      "marketSubType": "sz_cyb",
-      "price": 8.15,
-      "changePct": 0.74,
-      "chg60d": 0.37,
-      "pe": 14.21,
-      "pb": 1.04,
-      "totalMv": 5828000000,
-      "turnoverRate": 1.79,
-      "volumeRatio": 1.15,
-      "high52w": 13.55,
-      "low52w": 7.14
-    },
-    {
-      "code": "sz001206",
-      "name": "依依股份",
-      "market": "深圳主板",
-      "marketSubType": "sz_main",
-      "price": 17.5,
-      "changePct": 0.92,
-      "chg60d": 8.82,
-      "pe": 32.81,
-      "pb": 1.82,
-      "totalMv": 3229000000,
-      "turnoverRate": 2.71,
-      "volumeRatio": 0.56,
-      "high52w": 31.02,
-      "low52w": 13.38
-    },
-    {
-      "code": "sz000999",
-      "name": "华润三九",
-      "market": "深圳主板",
-      "marketSubType": "sz_main",
-      "price": 27.54,
-      "changePct": 1.66,
-      "chg60d": 17.57,
-      "pe": 14.21,
-      "pb": 2.03,
-      "totalMv": 45833000000,
-      "turnoverRate": 0.56,
-      "volumeRatio": 0.44,
-      "high52w": 29.49,
-      "low52w": 21.19
-    },
-    {
-      "code": "sz002583",
-      "name": "海能达",
-      "market": "深圳主板",
-      "marketSubType": "sz_main",
-      "price": 10.25,
-      "changePct": 9.98,
-      "chg60d": 24.54,
-      "pe": -77.36,
-      "pb": 8.22,
-      "totalMv": 18760000000,
-      "turnoverRate": 1.7,
-      "volumeRatio": 0.5,
-      "high52w": 12.45,
-      "low52w": 6.97
-    },
-    {
-      "code": "sz002027",
-      "name": "分众传媒",
-      "market": "深圳主板",
-      "marketSubType": "sz_main",
-      "price": 5.64,
-      "changePct": 1.44,
-      "chg60d": 21.03,
-      "pe": 25.6,
-      "pb": 5.57,
-      "totalMv": 81454000000,
-      "turnoverRate": 0.65,
-      "volumeRatio": 0.73,
-      "high52w": 8.08,
-      "low52w": 4.4
-    },
-    {
-      "code": "sz000088",
-      "name": "盐田港",
-      "market": "深圳主板",
-      "marketSubType": "sz_main",
-      "price": 4.84,
-      "changePct": 0.83,
-      "chg60d": 6.37,
-      "pe": 16.46,
-      "pb": 1.36,
-      "totalMv": 25165000000,
-      "turnoverRate": 1.61,
-      "volumeRatio": 0.69,
-      "high52w": 4.89,
-      "low52w": 3.98
-    },
-    {
-      "code": "sz002077",
-      "name": "大港股份",
-      "market": "深圳主板",
-      "marketSubType": "sz_main",
-      "price": 14.63,
-      "changePct": 2.88,
-      "chg60d": 5.86,
-      "pe": 141.93,
-      "pb": 2.49,
-      "totalMv": 8490000000.000001,
-      "turnoverRate": 13.46,
-      "volumeRatio": 1.35,
-      "high52w": 20.39,
-      "low52w": 10.64
-    },
-    {
-      "code": "sz301061",
-      "name": "匠心家居",
-      "market": "创业板",
-      "marketSubType": "sz_cyb",
-      "price": 54.2,
-      "changePct": 2.01,
-      "chg60d": 34.79,
-      "pe": 24.03,
-      "pb": 3.56,
-      "totalMv": 15490000000,
-      "turnoverRate": 1.72,
-      "volumeRatio": 0.93,
-      "high52w": 84.88,
-      "low52w": 31.6
-    },
-    {
-      "code": "sz300824",
-      "name": "北鼎股份",
-      "market": "创业板",
-      "marketSubType": "sz_cyb",
-      "price": 9.67,
-      "changePct": 3.76,
-      "chg60d": 28.08,
-      "pe": 32.57,
-      "pb": 4.19,
-      "totalMv": 3156000000,
-      "turnoverRate": 9.19,
-      "volumeRatio": 0.98,
-      "high52w": 12.07,
-      "low52w": 6.85
-    },
-    {
-      "code": "sz002683",
-      "name": "广东宏大",
-      "market": "深圳主板",
-      "marketSubType": "sz_main",
-      "price": 28.38,
-      "changePct": 1.21,
-      "chg60d": 3.2,
-      "pe": 21.59,
-      "pb": 3.06,
-      "totalMv": 21566000000,
-      "turnoverRate": 1.18,
-      "volumeRatio": 1.34,
-      "high52w": 54.36,
-      "low52w": 24.37
-    },
-    {
-      "code": "sz000719",
-      "name": "中原传媒",
-      "market": "深圳主板",
-      "marketSubType": "sz_main",
-      "price": 13.72,
-      "changePct": 2.16,
-      "chg60d": 13.95,
-      "pe": 10.34,
-      "pb": 1.14,
-      "totalMv": 14038000000,
-      "turnoverRate": 1.1,
-      "volumeRatio": 0.86,
-      "high52w": 14.59,
-      "low52w": 10.36
-    },
-    {
-      "code": "sz000848",
-      "name": "承德露露",
-      "market": "深圳主板",
-      "marketSubType": "sz_main",
-      "price": 8.13,
-      "changePct": 2.26,
-      "chg60d": 0.25,
-      "pe": 13.38,
-      "pb": 2.5,
-      "totalMv": 8263000000,
-      "turnoverRate": 1.38,
-      "volumeRatio": 0.67,
-      "high52w": 9.38,
-      "low52w": 7.1
     },
     {
       "code": "sz000885",
       "name": "城发环境",
       "market": "深圳主板",
       "marketSubType": "sz_main",
-      "price": 11.7,
-      "changePct": 1.04,
-      "chg60d": 0.52,
-      "pe": 6.45,
+      "price": 11.79,
+      "changePct": 0.77,
+      "chg60d": 0.43,
+      "pe": 6.5,
       "pb": 0.75,
-      "totalMv": 7512000000,
-      "turnoverRate": 0.46,
-      "volumeRatio": 0.93,
+      "totalMv": 7570000000,
+      "turnoverRate": 0.43,
+      "volumeRatio": 0.85,
       "high52w": 14.29,
       "low52w": 10.77
     },
     {
-      "code": "sz301199",
-      "name": "迈赫股份",
+      "code": "sz301608",
+      "name": "博实结",
       "market": "创业板",
       "marketSubType": "sz_cyb",
-      "price": 18.28,
-      "changePct": 0.16,
-      "chg60d": 2.28,
-      "pe": 46.69,
-      "pb": 1.79,
-      "totalMv": 3411999999.9999995,
-      "turnoverRate": 0.81,
-      "volumeRatio": 0.91,
-      "high52w": 26.06,
-      "low52w": 15.07
-    },
-    {
-      "code": "sz002248",
-      "name": "华东数控",
-      "market": "深圳主板",
-      "marketSubType": "sz_main",
-      "price": 10.37,
-      "changePct": 9.97,
-      "chg60d": 6.8,
-      "pe": 119.7,
-      "pb": 25.85,
-      "totalMv": 3189000000,
-      "turnoverRate": 17.61,
-      "volumeRatio": 1.17,
-      "high52w": 15.58,
-      "low52w": 7.39
-    },
-    {
-      "code": "sz000818",
-      "name": "航锦科技",
-      "market": "深圳主板",
-      "marketSubType": "sz_main",
-      "price": 12.67,
-      "changePct": 6.03,
-      "chg60d": 9.51,
-      "pe": -79.53,
-      "pb": 3.79,
-      "totalMv": 8362000000,
-      "turnoverRate": 18.89,
-      "volumeRatio": 2.1,
-      "high52w": 25.9,
-      "low52w": 8.21
-    },
-    {
-      "code": "sz002833",
-      "name": "弘亚数控",
-      "market": "深圳主板",
-      "marketSubType": "sz_main",
-      "price": 18.04,
-      "changePct": 0.22,
-      "chg60d": 1.23,
-      "pe": 17.46,
-      "pb": 2.59,
-      "totalMv": 7740000000.000001,
-      "turnoverRate": 0.57,
-      "volumeRatio": 0.3,
-      "high52w": 21.62,
-      "low52w": 14.72
-    },
-    {
-      "code": "sz000928",
-      "name": "中钢国际",
-      "market": "深圳主板",
-      "marketSubType": "sz_main",
-      "price": 5.45,
-      "changePct": 0.74,
-      "chg60d": 0.55,
-      "pe": 15.8,
-      "pb": 0.9,
-      "totalMv": 7819000000,
-      "turnoverRate": 0.72,
-      "volumeRatio": 0.58,
-      "high52w": 7.27,
-      "low52w": 4.76
-    },
-    {
-      "code": "sz300633",
-      "name": "开立医疗",
-      "market": "创业板",
-      "marketSubType": "sz_cyb",
-      "price": 19.15,
-      "changePct": 0.58,
-      "chg60d": 3.23,
-      "pe": 46.42,
-      "pb": 2.7,
-      "totalMv": 8136000000,
-      "turnoverRate": 1.22,
-      "volumeRatio": 0.52,
-      "high52w": 29.96,
-      "low52w": 16.36
-    },
-    {
-      "code": "sz002984",
-      "name": "森麒麟",
-      "market": "深圳主板",
-      "marketSubType": "sz_main",
-      "price": 14.88,
-      "changePct": 0.54,
-      "chg60d": 15.62,
-      "pe": 24.33,
-      "pb": 1.13,
-      "totalMv": 15419999999.999998,
-      "turnoverRate": 2.11,
-      "volumeRatio": 0.76,
-      "high52w": 22.64,
-      "low52w": 11.65
-    },
-    {
-      "code": "sz002570",
-      "name": "贝因美",
-      "market": "深圳主板",
-      "marketSubType": "sz_main",
-      "price": 4.91,
-      "changePct": 3.37,
-      "chg60d": 11.85,
-      "pe": 52.35,
+      "price": 54.84,
+      "changePct": 5.44,
+      "chg60d": 9.28,
+      "pe": 29.61,
       "pb": 3.21,
-      "totalMv": 5303000000,
-      "turnoverRate": 4.77,
-      "volumeRatio": 0.51,
-      "high52w": 6.57,
-      "low52w": 3.8
+      "totalMv": 7272000000,
+      "turnoverRate": 11.9,
+      "volumeRatio": 2.35,
+      "high52w": 71.1,
+      "low52w": 36.76
     },
     {
-      "code": "sz002541",
-      "name": "鸿路钢构",
-      "market": "深圳主板",
-      "marketSubType": "sz_main",
-      "price": 18.4,
-      "changePct": 2.05,
-      "chg60d": 0.05,
-      "pe": 16.72,
-      "pb": 1.2,
-      "totalMv": 13897999999.999998,
-      "turnoverRate": 0.81,
-      "volumeRatio": 0.77,
-      "high52w": 24.97,
-      "low52w": 15.48
-    },
-    {
-      "code": "sz301180",
-      "name": "万祥科技",
+      "code": "sz301361",
+      "name": "众智科技",
       "market": "创业板",
       "marketSubType": "sz_cyb",
-      "price": 11.92,
-      "changePct": 3.29,
-      "chg60d": 4.1,
-      "pe": 1243.1,
-      "pb": 3.59,
-      "totalMv": 4768000000,
-      "turnoverRate": 4.93,
-      "volumeRatio": 2.47,
-      "high52w": 23.44,
-      "low52w": 9.19
+      "price": 26.88,
+      "changePct": 3.07,
+      "chg60d": 0.41,
+      "pe": 31.34,
+      "pb": 2.46,
+      "totalMv": 3127000000,
+      "turnoverRate": 2.18,
+      "volumeRatio": 1.02,
+      "high52w": 52.05,
+      "low52w": 22.44
     },
     {
-      "code": "sz002533",
-      "name": "金杯电工",
+      "code": "sz300407",
+      "name": "凯发电气",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 11.75,
+      "changePct": 2.62,
+      "chg60d": 11.16,
+      "pe": 60.76,
+      "pb": 1.86,
+      "totalMv": 4071000000,
+      "turnoverRate": 2.6,
+      "volumeRatio": 0.75,
+      "high52w": 14.6,
+      "low52w": 8.7
+    },
+    {
+      "code": "sz300825",
+      "name": "阿尔特",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 14.6,
+      "changePct": 8.07,
+      "chg60d": 11.37,
+      "pe": -114.21,
+      "pb": 3.47,
+      "totalMv": 7225000000,
+      "turnoverRate": 14.15,
+      "volumeRatio": 1.35,
+      "high52w": 18.2,
+      "low52w": 7.9
+    },
+    {
+      "code": "sz000856",
+      "name": "冀东装备",
       "market": "深圳主板",
       "marketSubType": "sz_main",
-      "price": 11.1,
-      "changePct": 1.37,
-      "chg60d": 2.02,
-      "pe": 13.01,
-      "pb": 1.75,
-      "totalMv": 8147000000,
-      "turnoverRate": 1.18,
-      "volumeRatio": 0.57,
-      "high52w": 16.15,
-      "low52w": 9.78
+      "price": 8.73,
+      "changePct": 3.56,
+      "chg60d": 1.04,
+      "pe": 79.86,
+      "pb": 4.69,
+      "totalMv": 1982000000,
+      "turnoverRate": 1.87,
+      "volumeRatio": 1.3,
+      "high52w": 12.67,
+      "low52w": 6.4
+    },
+    {
+      "code": "sz000726",
+      "name": "鲁泰A",
+      "market": "深圳主板",
+      "marketSubType": "sz_main",
+      "price": 6.14,
+      "changePct": 1.15,
+      "chg60d": 0.66,
+      "pe": 10.48,
+      "pb": 0.51,
+      "totalMv": 5020000000,
+      "turnoverRate": 1.11,
+      "volumeRatio": 0.79,
+      "high52w": 7.78,
+      "low52w": 5.24
+    },
+    {
+      "code": "sz000026",
+      "name": "飞亚达",
+      "market": "深圳主板",
+      "marketSubType": "sz_main",
+      "price": 29,
+      "changePct": 6.62,
+      "chg60d": 46.54,
+      "pe": 137.05,
+      "pb": 3.44,
+      "totalMv": 11767000000,
+      "turnoverRate": 8.56,
+      "volumeRatio": 1.05,
+      "high52w": 29.77,
+      "low52w": 12.91
+    },
+    {
+      "code": "sz300856",
+      "name": "科思股份",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 10.75,
+      "changePct": 1.32,
+      "chg60d": 3.56,
+      "pe": 41.92,
+      "pb": 1.91,
+      "totalMv": 5114000000,
+      "turnoverRate": 0.65,
+      "volumeRatio": 0.76,
+      "high52w": 15.09,
+      "low52w": 9.01
+    },
+    {
+      "code": "sz300017",
+      "name": "网宿科技",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 18.57,
+      "changePct": 5.87,
+      "chg60d": 22.57,
+      "pe": 60.93,
+      "pb": 4.51,
+      "totalMv": 46345000000,
+      "turnoverRate": 6.22,
+      "volumeRatio": 1.44,
+      "high52w": 23.77,
+      "low52w": 9.62
+    },
+    {
+      "code": "sz300532",
+      "name": "今天国际",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 7.91,
+      "changePct": 2.73,
+      "chg60d": 12.84,
+      "pe": 20.76,
+      "pb": 2.61,
+      "totalMv": 5028000000,
+      "turnoverRate": 1.77,
+      "volumeRatio": 0.9,
+      "high52w": 9.09,
+      "low52w": 6.01
+    },
+    {
+      "code": "sz301600",
+      "name": "慧翰股份",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 83.85,
+      "changePct": 7.25,
+      "chg60d": 7.36,
+      "pe": 81.44,
+      "pb": 6.95,
+      "totalMv": 8764000000,
+      "turnoverRate": 6.69,
+      "volumeRatio": 1.21,
+      "high52w": 146.3,
+      "low52w": 54.29
+    },
+    {
+      "code": "sz002009",
+      "name": "天奇股份",
+      "market": "深圳主板",
+      "marketSubType": "sz_main",
+      "price": 17.4,
+      "changePct": 2.96,
+      "chg60d": 11.68,
+      "pe": 160.59,
+      "pb": 3.4,
+      "totalMv": 6998999999.999999,
+      "turnoverRate": 11.19,
+      "volumeRatio": 0.84,
+      "high52w": 37.95,
+      "low52w": 13.02
+    },
+    {
+      "code": "sz300461",
+      "name": "田中精机",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 55.2,
+      "changePct": 10.91,
+      "chg60d": 66.02,
+      "pe": 618.57,
+      "pb": 14.82,
+      "totalMv": 8696000000,
+      "turnoverRate": 11.92,
+      "volumeRatio": 1.17,
+      "high52w": 77.55,
+      "low52w": 18.77
+    },
+    {
+      "code": "sz301275",
+      "name": "汉朔科技",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 41.47,
+      "changePct": 2.55,
+      "chg60d": 0.07,
+      "pe": 28.27,
+      "pb": 4.05,
+      "totalMv": 17517000000,
+      "turnoverRate": 1.62,
+      "volumeRatio": 0.75,
+      "high52w": 83.58,
+      "low52w": 34.52
+    },
+    {
+      "code": "sz301606",
+      "name": "绿联科技",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 66.95,
+      "changePct": 0.15,
+      "chg60d": 21.57,
+      "pe": 29.52,
+      "pb": 7.23,
+      "totalMv": 27777999999.999996,
+      "turnoverRate": 1.9,
+      "volumeRatio": 0.86,
+      "high52w": 92.4,
+      "low52w": 41.76
+    },
+    {
+      "code": "sz300454",
+      "name": "深信服",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 152.95,
+      "changePct": 7.06,
+      "chg60d": 6.91,
+      "pe": 62.91,
+      "pb": 5.69,
+      "totalMv": 66007000000.00001,
+      "turnoverRate": 6.19,
+      "volumeRatio": 1.9,
+      "high52w": 187.89,
+      "low52w": 88.25
+    },
+    {
+      "code": "sz300007",
+      "name": "汉威科技",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 42.06,
+      "changePct": 8.63,
+      "chg60d": 38.67,
+      "pe": 85.85,
+      "pb": 4.57,
+      "totalMv": 13772000000,
+      "turnoverRate": 12.89,
+      "volumeRatio": 1.08,
+      "high52w": 67.83,
+      "low52w": 25.33
+    },
+    {
+      "code": "sz300918",
+      "name": "南山智尚",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 11.13,
+      "changePct": 13.34,
+      "chg60d": 3.47,
+      "pe": 51.52,
+      "pb": 1.44,
+      "totalMv": 5633000000,
+      "turnoverRate": 5.9,
+      "volumeRatio": 2.66,
+      "high52w": 21.43,
+      "low52w": 7.99
+    },
+    {
+      "code": "sz002432",
+      "name": "九安医疗",
+      "market": "深圳主板",
+      "marketSubType": "sz_main",
+      "price": 69.85,
+      "changePct": 10,
+      "chg60d": 12.44,
+      "pe": 5.54,
+      "pb": 1.28,
+      "totalMv": 32568000000,
+      "turnoverRate": 13.67,
+      "volumeRatio": 1.25,
+      "high52w": 93.46,
+      "low52w": 38.49
+    },
+    {
+      "code": "sz301596",
+      "name": "瑞迪智驱",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 56.99,
+      "changePct": 2.35,
+      "chg60d": 21.67,
+      "pe": 57.54,
+      "pb": 6.51,
+      "totalMv": 6157000000,
+      "turnoverRate": 10.9,
+      "volumeRatio": 0.79,
+      "high52w": 67,
+      "low52w": 38.08
+    },
+    {
+      "code": "sz300531",
+      "name": "优博讯",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 16.63,
+      "changePct": 2.78,
+      "chg60d": 7.99,
+      "pe": 34.01,
+      "pb": 3.49,
+      "totalMv": 5340000000,
+      "turnoverRate": 4.7,
+      "volumeRatio": 1.45,
+      "high52w": 21.31,
+      "low52w": 12.06
+    },
+    {
+      "code": "sz002588",
+      "name": "史丹利",
+      "market": "深圳主板",
+      "marketSubType": "sz_main",
+      "price": 8.25,
+      "changePct": 1.1,
+      "chg60d": 7.42,
+      "pe": 10.95,
+      "pb": 1.2,
+      "totalMv": 9503000000,
+      "turnoverRate": 0.95,
+      "volumeRatio": 0.77,
+      "high52w": 11.95,
+      "low52w": 6.74
+    },
+    {
+      "code": "sz300733",
+      "name": "西菱动力",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 13.9,
+      "changePct": 2.28,
+      "chg60d": 2.21,
+      "pe": 55.42,
+      "pb": 3.08,
+      "totalMv": 5513000000,
+      "turnoverRate": 1.74,
+      "volumeRatio": 0.72,
+      "high52w": 16.7,
+      "low52w": 10.71
+    },
+    {
+      "code": "sz301381",
+      "name": "赛维时代",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 25.35,
+      "changePct": 3.47,
+      "chg60d": 5.58,
+      "pe": 32.63,
+      "pb": 3.62,
+      "totalMv": 10304000000,
+      "turnoverRate": 1.34,
+      "volumeRatio": 1.18,
+      "high52w": 26.58,
+      "low52w": 16.28
     },
     {
       "code": "sz301017",
       "name": "漱玉平民",
       "market": "创业板",
       "marketSubType": "sz_cyb",
-      "price": 12.44,
-      "changePct": 0.97,
-      "chg60d": 2.13,
-      "pe": 187.59,
-      "pb": 2.53,
-      "totalMv": 5046000000,
-      "turnoverRate": 1.87,
-      "volumeRatio": 0.76,
+      "price": 12.71,
+      "changePct": 2.17,
+      "chg60d": 2.25,
+      "pe": 191.66,
+      "pb": 2.59,
+      "totalMv": 5155000000,
+      "turnoverRate": 1.78,
+      "volumeRatio": 0.77,
       "high52w": 22.97,
       "low52w": 9.34
     },
     {
-      "code": "sz001872",
-      "name": "招商港口",
+      "code": "sz300638",
+      "name": "广和通",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 19.92,
+      "changePct": 1.79,
+      "chg60d": 0.66,
+      "pe": 86.35,
+      "pb": 2.9,
+      "totalMv": 17897000000,
+      "turnoverRate": 11.98,
+      "volumeRatio": 1.11,
+      "high52w": 36.14,
+      "low52w": 15.6
+    },
+    {
+      "code": "sz301513",
+      "name": "尚水智能",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 60,
+      "changePct": 2.74,
+      "chg60d": 29.56,
+      "pe": 166.42,
+      "pb": 4.68,
+      "totalMv": 6000000000,
+      "turnoverRate": 26.12,
+      "volumeRatio": 0.82,
+      "high52w": 116.31,
+      "low52w": 40.5
+    },
+    {
+      "code": "sz003013",
+      "name": "地铁设计",
       "market": "深圳主板",
       "marketSubType": "sz_main",
-      "price": 28.29,
-      "changePct": 2.95,
-      "chg60d": 23.11,
-      "pe": 14.12,
-      "pb": 1.07,
-      "totalMv": 70220000000,
-      "turnoverRate": 0.21,
-      "volumeRatio": 1.08,
-      "high52w": 28.45,
-      "low52w": 18.2
+      "price": 26.88,
+      "changePct": 7.39,
+      "chg60d": 40.22,
+      "pe": 44.34,
+      "pb": 3.65,
+      "totalMv": 12336000000,
+      "turnoverRate": 5.11,
+      "volumeRatio": 1.09,
+      "high52w": 27.53,
+      "low52w": 12.5
+    },
+    {
+      "code": "sz301525",
+      "name": "儒竞科技",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 47.17,
+      "changePct": 2.39,
+      "chg60d": 22.36,
+      "pe": 130.06,
+      "pb": 1.91,
+      "totalMv": 6228000000,
+      "turnoverRate": 3.78,
+      "volumeRatio": 0.73,
+      "high52w": 76.05,
+      "low52w": 34.96
+    },
+    {
+      "code": "sz000928",
+      "name": "中钢国际",
+      "market": "深圳主板",
+      "marketSubType": "sz_main",
+      "price": 5.51,
+      "changePct": 1.1,
+      "chg60d": 1.85,
+      "pe": 15.97,
+      "pb": 0.91,
+      "totalMv": 7905000000,
+      "turnoverRate": 0.72,
+      "volumeRatio": 0.67,
+      "high52w": 7.27,
+      "low52w": 4.76
+    },
+    {
+      "code": "sz300415",
+      "name": "伊之密",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 20.48,
+      "changePct": 5.89,
+      "chg60d": 8.42,
+      "pe": 15.74,
+      "pb": 2.78,
+      "totalMv": 9596000000,
+      "turnoverRate": 4.74,
+      "volumeRatio": 2.2,
+      "high52w": 28.19,
+      "low52w": 15.56
+    },
+    {
+      "code": "sz300633",
+      "name": "开立医疗",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 19.84,
+      "changePct": 3.6,
+      "chg60d": 4.42,
+      "pe": 48.09,
+      "pb": 2.8,
+      "totalMv": 8429000000.000001,
+      "turnoverRate": 1.67,
+      "volumeRatio": 0.96,
+      "high52w": 29.96,
+      "low52w": 16.36
+    },
+    {
+      "code": "sz002304",
+      "name": "洋河股份",
+      "market": "深圳主板",
+      "marketSubType": "sz_main",
+      "price": 40.05,
+      "changePct": 0.5,
+      "chg60d": 5.23,
+      "pe": 975.32,
+      "pb": 1.3,
+      "totalMv": 60333000000.00001,
+      "turnoverRate": 0.46,
+      "volumeRatio": 0.53,
+      "high52w": 63.23,
+      "low52w": 33.66
+    },
+    {
+      "code": "sz300952",
+      "name": "恒辉安防",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 20.05,
+      "changePct": 9.62,
+      "chg60d": 25.94,
+      "pe": 69,
+      "pb": 2.76,
+      "totalMv": 4838000000,
+      "turnoverRate": 10.6,
+      "volumeRatio": 1.76,
+      "high52w": 39.85,
+      "low52w": 13.88
+    },
+    {
+      "code": "sz301510",
+      "name": "固高科技",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 28.58,
+      "changePct": 1.17,
+      "chg60d": 4.54,
+      "pe": 68.48,
+      "pb": 7.35,
+      "totalMv": 11558000000,
+      "turnoverRate": 3.95,
+      "volumeRatio": 0.8,
+      "high52w": 42.65,
+      "low52w": 22.14
+    },
+    {
+      "code": "sz002984",
+      "name": "森麒麟",
+      "market": "深圳主板",
+      "marketSubType": "sz_main",
+      "price": 15.22,
+      "changePct": 2.28,
+      "chg60d": 17.98,
+      "pe": 24.88,
+      "pb": 1.16,
+      "totalMv": 15772000000,
+      "turnoverRate": 2,
+      "volumeRatio": 0.78,
+      "high52w": 22.33,
+      "low52w": 11.65
+    },
+    {
+      "code": "sz300946",
+      "name": "恒而达",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 44,
+      "changePct": 12.22,
+      "chg60d": 20.81,
+      "pe": 232.02,
+      "pb": 5.76,
+      "totalMv": 6864000000,
+      "turnoverRate": 11.74,
+      "volumeRatio": 1.46,
+      "high52w": 58.52,
+      "low52w": 25.4
+    },
+    {
+      "code": "sz300119",
+      "name": "瑞普生物",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 16.85,
+      "changePct": 1.69,
+      "chg60d": 0.54,
+      "pe": 23.23,
+      "pb": 1.63,
+      "totalMv": 7831000000,
+      "turnoverRate": 0.96,
+      "volumeRatio": 1.12,
+      "high52w": 21.12,
+      "low52w": 13.91
+    },
+    {
+      "code": "sz003021",
+      "name": "兆威机电",
+      "market": "深圳主板",
+      "marketSubType": "sz_main",
+      "price": 110,
+      "changePct": 8.01,
+      "chg60d": 59.47,
+      "pe": 150.72,
+      "pb": 5.78,
+      "totalMv": 29489000000,
+      "turnoverRate": 9.76,
+      "volumeRatio": 1.29,
+      "high52w": 136.82,
+      "low52w": 59.52
+    },
+    {
+      "code": "sz300224",
+      "name": "正海磁材",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 14.77,
+      "changePct": 0.54,
+      "chg60d": 29.45,
+      "pe": 36.29,
+      "pb": 2.61,
+      "totalMv": 13746000000,
+      "turnoverRate": 4.97,
+      "volumeRatio": 0.72,
+      "high52w": 19.6,
+      "low52w": 10.23
+    },
+    {
+      "code": "sz301097",
+      "name": "天益医疗",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 35.73,
+      "changePct": 4.63,
+      "chg60d": 6.15,
+      "pe": 356.68,
+      "pb": 2.8,
+      "totalMv": 2916000000,
+      "turnoverRate": 2.4,
+      "volumeRatio": 1.06,
+      "high52w": 46.34,
+      "low52w": 26
+    },
+    {
+      "code": "sz301076",
+      "name": "新瀚新材",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 21.81,
+      "changePct": 3.41,
+      "chg60d": 4.65,
+      "pe": 75.96,
+      "pb": 4.14,
+      "totalMv": 4976000000,
+      "turnoverRate": 6.64,
+      "volumeRatio": 1.22,
+      "high52w": 40.67,
+      "low52w": 16.07
+    },
+    {
+      "code": "sz002318",
+      "name": "久立特材",
+      "market": "深圳主板",
+      "marketSubType": "sz_main",
+      "price": 18.52,
+      "changePct": 1.31,
+      "chg60d": 1.42,
+      "pe": 25.81,
+      "pb": 2.3,
+      "totalMv": 18097000000,
+      "turnoverRate": 0.91,
+      "volumeRatio": 1.35,
+      "high52w": 35.14,
+      "low52w": 15.66
+    },
+    {
+      "code": "sz300421",
+      "name": "力星股份",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 17.45,
+      "changePct": 4.37,
+      "chg60d": 1.28,
+      "pe": 139.59,
+      "pb": 4.07,
+      "totalMv": 5131000000,
+      "turnoverRate": 8.16,
+      "volumeRatio": 0.8,
+      "high52w": 38.86,
+      "low52w": 12.39
+    },
+    {
+      "code": "sz301575",
+      "name": "艾芬达",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 34.9,
+      "changePct": 4.46,
+      "chg60d": 38.22,
+      "pe": 38.8,
+      "pb": 2.94,
+      "totalMv": 4235000000,
+      "turnoverRate": 19.94,
+      "volumeRatio": 0.78,
+      "high52w": 40.14,
+      "low52w": 19.9
+    },
+    {
+      "code": "sz000795",
+      "name": "英洛华",
+      "market": "深圳主板",
+      "marketSubType": "sz_main",
+      "price": 8.34,
+      "changePct": 3.6,
+      "chg60d": 2.66,
+      "pe": 36.94,
+      "pb": 3.49,
+      "totalMv": 9310000000,
+      "turnoverRate": 1.21,
+      "volumeRatio": 1.67,
+      "high52w": 11.04,
+      "low52w": 7.16
+    },
+    {
+      "code": "sz301234",
+      "name": "五洲医疗",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 128.9,
+      "changePct": 5.93,
+      "chg60d": 12.92,
+      "pe": 489.23,
+      "pb": 11.46,
+      "totalMv": 8765000000,
+      "turnoverRate": 4.88,
+      "volumeRatio": 1.04,
+      "high52w": 157.57,
+      "low52w": 31.8
+    },
+    {
+      "code": "sz002050",
+      "name": "三花智控",
+      "market": "深圳主板",
+      "marketSubType": "sz_main",
+      "price": 35.43,
+      "changePct": 3.72,
+      "chg60d": 0.68,
+      "pe": 38.34,
+      "pb": 4.55,
+      "totalMv": 149067000000,
+      "turnoverRate": 1.77,
+      "volumeRatio": 0.83,
+      "high52w": 60.37,
+      "low52w": 30.12
+    },
+    {
+      "code": "sz300473",
+      "name": "德尔股份",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 59.89,
+      "changePct": 20,
+      "chg60d": 96.68,
+      "pe": 57.35,
+      "pb": 5.25,
+      "totalMv": 10341000000,
+      "turnoverRate": 14,
+      "volumeRatio": 1.16,
+      "high52w": 61.25,
+      "low52w": 19.96
+    },
+    {
+      "code": "sz301252",
+      "name": "同星科技",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 63.72,
+      "changePct": 0.27,
+      "chg60d": 72.78,
+      "pe": 99.73,
+      "pb": 8.33,
+      "totalMv": 10838000000,
+      "turnoverRate": 10.28,
+      "volumeRatio": 0.92,
+      "high52w": 71,
+      "low52w": 23.61
+    },
+    {
+      "code": "sz001308",
+      "name": "康冠科技",
+      "market": "深圳主板",
+      "marketSubType": "sz_main",
+      "price": 20.43,
+      "changePct": 3.34,
+      "chg60d": 12.94,
+      "pe": 28.1,
+      "pb": 1.85,
+      "totalMv": 14385000000,
+      "turnoverRate": 1.09,
+      "volumeRatio": 1.23,
+      "high52w": 25,
+      "low52w": 16.22
+    },
+    {
+      "code": "sz001282",
+      "name": "三联锻造",
+      "market": "深圳主板",
+      "marketSubType": "sz_main",
+      "price": 17.86,
+      "changePct": 3.54,
+      "chg60d": 15.08,
+      "pe": 49.53,
+      "pb": 2.39,
+      "totalMv": 3968000000,
+      "turnoverRate": 3.72,
+      "volumeRatio": 0.9,
+      "high52w": 26.11,
+      "low52w": 13.46
+    },
+    {
+      "code": "sz300717",
+      "name": "华信新材",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 19.91,
+      "changePct": 4.57,
+      "chg60d": 11.67,
+      "pe": 39.78,
+      "pb": 2.71,
+      "totalMv": 2046000000,
+      "turnoverRate": 2.04,
+      "volumeRatio": 1.27,
+      "high52w": 25.77,
+      "low52w": 14.28
+    },
+    {
+      "code": "sz002675",
+      "name": "东诚药业",
+      "market": "深圳主板",
+      "marketSubType": "sz_main",
+      "price": 12.88,
+      "changePct": 0.78,
+      "chg60d": 3.29,
+      "pe": 50.55,
+      "pb": 2.39,
+      "totalMv": 10621000000,
+      "turnoverRate": 0.72,
+      "volumeRatio": 1.11,
+      "high52w": 15.4,
+      "low52w": 11.24
+    },
+    {
+      "code": "sz002249",
+      "name": "大洋电机",
+      "market": "深圳主板",
+      "marketSubType": "sz_main",
+      "price": 6.86,
+      "changePct": 0.44,
+      "chg60d": 9.2,
+      "pe": 23.29,
+      "pb": 1.78,
+      "totalMv": 16947000000,
+      "turnoverRate": 5.85,
+      "volumeRatio": 0.86,
+      "high52w": 11.88,
+      "low52w": 5.85
+    },
+    {
+      "code": "sz300759",
+      "name": "康龙化成",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 49.75,
+      "changePct": 4.76,
+      "chg60d": 14.9,
+      "pe": 51.64,
+      "pb": 5.44,
+      "totalMv": 91405000000,
+      "turnoverRate": 2.9,
+      "volumeRatio": 1.76,
+      "high52w": 53.57,
+      "low52w": 20.81
+    },
+    {
+      "code": "sz002687",
+      "name": "乔治白",
+      "market": "深圳主板",
+      "marketSubType": "sz_main",
+      "price": 7.4,
+      "changePct": 2.78,
+      "chg60d": 16.35,
+      "pe": 50.03,
+      "pb": 2.45,
+      "totalMv": 3735000000,
+      "turnoverRate": 5.13,
+      "volumeRatio": 0.99,
+      "high52w": 7.54,
+      "low52w": 4
+    },
+    {
+      "code": "sz300079",
+      "name": "数码视讯",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 4.85,
+      "changePct": 3.63,
+      "chg60d": 1.25,
+      "pe": 162.96,
+      "pb": 1.7,
+      "totalMv": 6916000000,
+      "turnoverRate": 2.49,
+      "volumeRatio": 1.61,
+      "high52w": 7.16,
+      "low52w": 3.98
+    },
+    {
+      "code": "sz002520",
+      "name": "日发精机",
+      "market": "深圳主板",
+      "marketSubType": "sz_main",
+      "price": 7.55,
+      "changePct": 6.64,
+      "chg60d": 21.19,
+      "pe": 47.97,
+      "pb": 15.68,
+      "totalMv": 5664000000,
+      "turnoverRate": 12.52,
+      "volumeRatio": 1.3,
+      "high52w": 8.22,
+      "low52w": 4.8
+    },
+    {
+      "code": "sz001311",
+      "name": "多利科技",
+      "market": "深圳主板",
+      "marketSubType": "sz_main",
+      "price": 16.7,
+      "changePct": 10.01,
+      "chg60d": 0.06,
+      "pe": 22.04,
+      "pb": 1.38,
+      "totalMv": 6741000000,
+      "turnoverRate": 6.11,
+      "volumeRatio": 2.24,
+      "high52w": 36.13,
+      "low52w": 12.5
+    },
+    {
+      "code": "sz301180",
+      "name": "万祥科技",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 12.48,
+      "changePct": 4.7,
+      "chg60d": 8.71,
+      "pe": 1301.5,
+      "pb": 3.76,
+      "totalMv": 4992000000,
+      "turnoverRate": 5.59,
+      "volumeRatio": 2.12,
+      "high52w": 23.44,
+      "low52w": 9.19
+    },
+    {
+      "code": "sz300770",
+      "name": "新媒股份",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 40.1,
+      "changePct": 2.61,
+      "chg60d": 23.2,
+      "pe": 14.91,
+      "pb": 2.67,
+      "totalMv": 9136000000,
+      "turnoverRate": 1.23,
+      "volumeRatio": 1.05,
+      "high52w": 48.75,
+      "low52w": 29.02
+    },
+    {
+      "code": "sz300215",
+      "name": "电科院",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 6.39,
+      "changePct": 1.27,
+      "chg60d": 0.84,
+      "pe": 82.68,
+      "pb": 2.38,
+      "totalMv": 4787000000,
+      "turnoverRate": 6.59,
+      "volumeRatio": 1.06,
+      "high52w": 11.31,
+      "low52w": 4.48
     },
     {
       "code": "sz000573",
       "name": "粤宏远A",
       "market": "深圳主板",
       "marketSubType": "sz_main",
-      "price": 5.07,
-      "changePct": 9.98,
-      "chg60d": 37.4,
-      "pe": 116.82,
-      "pb": 2.03,
-      "totalMv": 3236000000,
-      "turnoverRate": 12.63,
-      "volumeRatio": 2.06,
-      "high52w": 5.07,
+      "price": 5.58,
+      "changePct": 10.06,
+      "chg60d": 49.6,
+      "pe": 128.58,
+      "pb": 2.23,
+      "totalMv": 3561999999.9999995,
+      "turnoverRate": 1.44,
+      "volumeRatio": 0.18,
+      "high52w": 5.58,
       "low52w": 3.26
+    },
+    {
+      "code": "sz002441",
+      "name": "众业达",
+      "market": "深圳主板",
+      "marketSubType": "sz_main",
+      "price": 8.36,
+      "changePct": 1.33,
+      "chg60d": 3.08,
+      "pe": 20.67,
+      "pb": 1.04,
+      "totalMv": 4552000000,
+      "turnoverRate": 1.01,
+      "volumeRatio": 0.88,
+      "high52w": 11.13,
+      "low52w": 7.13
+    },
+    {
+      "code": "sz300124",
+      "name": "汇川技术",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 57.36,
+      "changePct": 1.31,
+      "chg60d": 9.91,
+      "pe": 29.95,
+      "pb": 4.12,
+      "totalMv": 155542000000,
+      "turnoverRate": 0.96,
+      "volumeRatio": 0.81,
+      "high52w": 83.29,
+      "low52w": 48.24
+    },
+    {
+      "code": "sz300973",
+      "name": "立高食品",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 25.45,
+      "changePct": 1.52,
+      "chg60d": 1.56,
+      "pe": 20.99,
+      "pb": 1.71,
+      "totalMv": 4310000000,
+      "turnoverRate": 2.3,
+      "volumeRatio": 0.47,
+      "high52w": 46.97,
+      "low52w": 19.94
+    },
+    {
+      "code": "sz300877",
+      "name": "金春股份",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 28.45,
+      "changePct": 0.53,
+      "chg60d": 3.19,
+      "pe": 103.53,
+      "pb": 2.08,
+      "totalMv": 3414000000,
+      "turnoverRate": 2,
+      "volumeRatio": 1.35,
+      "high52w": 34.96,
+      "low52w": 21.42
+    },
+    {
+      "code": "sz301560",
+      "name": "众捷股份",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 30.17,
+      "changePct": 6.99,
+      "chg60d": 27.3,
+      "pe": 177.7,
+      "pb": 3.78,
+      "totalMv": 3669000000,
+      "turnoverRate": 12.7,
+      "volumeRatio": 1.99,
+      "high52w": 49.92,
+      "low52w": 19.6
+    },
+    {
+      "code": "sz300793",
+      "name": "佳禾智能",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 12.7,
+      "changePct": 3.08,
+      "chg60d": 8.55,
+      "pe": -30.81,
+      "pb": 1.69,
+      "totalMv": 4833000000,
+      "turnoverRate": 3.34,
+      "volumeRatio": 0.79,
+      "high52w": 18.86,
+      "low52w": 9.73
+    },
+    {
+      "code": "sz000719",
+      "name": "中原传媒",
+      "market": "深圳主板",
+      "marketSubType": "sz_main",
+      "price": 13.74,
+      "changePct": 0.15,
+      "chg60d": 12.25,
+      "pe": 10.36,
+      "pb": 1.14,
+      "totalMv": 14059000000,
+      "turnoverRate": 1.1,
+      "volumeRatio": 0.91,
+      "high52w": 14.59,
+      "low52w": 10.36
+    },
+    {
+      "code": "sz002010",
+      "name": "传化智联",
+      "market": "深圳主板",
+      "marketSubType": "sz_main",
+      "price": 4.65,
+      "changePct": 1.53,
+      "chg60d": 2.42,
+      "pe": 24.37,
+      "pb": 0.71,
+      "totalMv": 12853000000,
+      "turnoverRate": 1.27,
+      "volumeRatio": 0.48,
+      "high52w": 7.29,
+      "low52w": 3.93
+    },
+    {
+      "code": "sz300921",
+      "name": "南凌科技",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 16.06,
+      "changePct": 20.03,
+      "chg60d": 0.06,
+      "pe": 130.9,
+      "pb": 4.92,
+      "totalMv": 4122999999.9999995,
+      "turnoverRate": 24.83,
+      "volumeRatio": 4.06,
+      "high52w": 24.63,
+      "low52w": 10.6
+    },
+    {
+      "code": "sz300508",
+      "name": "维宏股份",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 54.85,
+      "changePct": 0.64,
+      "chg60d": 38.86,
+      "pe": 245.66,
+      "pb": 6.79,
+      "totalMv": 6018000000,
+      "turnoverRate": 14.51,
+      "volumeRatio": 0.74,
+      "high52w": 65.65,
+      "low52w": 29.05
+    },
+    {
+      "code": "sz002315",
+      "name": "焦点科技",
+      "market": "深圳主板",
+      "marketSubType": "sz_main",
+      "price": 28.31,
+      "changePct": 4.08,
+      "chg60d": 17.57,
+      "pe": 22.72,
+      "pb": 4.13,
+      "totalMv": 11703000000,
+      "turnoverRate": 3.24,
+      "volumeRatio": 1.56,
+      "high52w": 47.79,
+      "low52w": 21.54
+    },
+    {
+      "code": "sz002832",
+      "name": "比音勒芬",
+      "market": "深圳主板",
+      "marketSubType": "sz_main",
+      "price": 32.1,
+      "changePct": 0.98,
+      "chg60d": 25.24,
+      "pe": 27.03,
+      "pb": 3.23,
+      "totalMv": 18320000000,
+      "turnoverRate": 1.7,
+      "volumeRatio": 0.79,
+      "high52w": 32.94,
+      "low52w": 14.04
+    },
+    {
+      "code": "sz002434",
+      "name": "万里扬",
+      "market": "深圳主板",
+      "marketSubType": "sz_main",
+      "price": 6.04,
+      "changePct": 4.86,
+      "chg60d": 2.03,
+      "pe": -81.23,
+      "pb": 1.37,
+      "totalMv": 7928000000,
+      "turnoverRate": 1.84,
+      "volumeRatio": 1.24,
+      "high52w": 11.26,
+      "low52w": 4.99
+    },
+    {
+      "code": "sz000700",
+      "name": "模塑科技",
+      "market": "深圳主板",
+      "marketSubType": "sz_main",
+      "price": 18.34,
+      "changePct": 3.21,
+      "chg60d": 56.12,
+      "pe": 29.4,
+      "pb": 4.12,
+      "totalMv": 16836000000.000002,
+      "turnoverRate": 7.7,
+      "volumeRatio": 0.89,
+      "high52w": 19.62,
+      "low52w": 9.24
+    },
+    {
+      "code": "sz300815",
+      "name": "玉禾田",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 16.74,
+      "changePct": 1.95,
+      "chg60d": 9.27,
+      "pe": 10.83,
+      "pb": 1.39,
+      "totalMv": 6672000000,
+      "turnoverRate": 1.6,
+      "volumeRatio": 0.67,
+      "high52w": 27,
+      "low52w": 13.91
+    },
+    {
+      "code": "sz301121",
+      "name": "紫建电子",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 37.49,
+      "changePct": 4.4,
+      "chg60d": 6.45,
+      "pe": 89.36,
+      "pb": 2.51,
+      "totalMv": 3704999999.9999995,
+      "turnoverRate": 2.86,
+      "volumeRatio": 0.82,
+      "high52w": 42.85,
+      "low52w": 27
+    },
+    {
+      "code": "sz301225",
+      "name": "恒勃股份",
+      "market": "创业板",
+      "marketSubType": "sz_cyb",
+      "price": 80.7,
+      "changePct": 2.46,
+      "chg60d": 35.02,
+      "pe": 105.07,
+      "pb": 7.13,
+      "totalMv": 11626000000,
+      "turnoverRate": 3.27,
+      "volumeRatio": 0.75,
+      "high52w": 128.92,
+      "low52w": 43.79
+    },
+    {
+      "code": "sz002583",
+      "name": "海能达",
+      "market": "深圳主板",
+      "marketSubType": "sz_main",
+      "price": 11.28,
+      "changePct": 10.05,
+      "chg60d": 36.56,
+      "pe": -85.14,
+      "pb": 9.04,
+      "totalMv": 20645000000,
+      "turnoverRate": 1.28,
+      "volumeRatio": 0.44,
+      "high52w": 12.45,
+      "low52w": 6.97
     }
   ],
   "roundtableVotes": {
